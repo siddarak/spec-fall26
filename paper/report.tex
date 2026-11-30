@@ -179,6 +179,7 @@ Qwen3-VL 4B went from eight correct rooms at three pairs to five at ten. The fix
 I would reverse each edit, shuffle the views and mark when the object or its former position is visible. I would then compare larger models on rooms with clutter, curved surfaces and partial occlusion. Giving each model a video and stills sampled from that video would test what continuous motion adds. Cases where separate views reveal the object's identity and location could test whether both clues matter.
 
 For training, I would use Blender's object identities and visibility masks to teach a model to match the same object across cameras. I would include unchanged pairs and reward answers that name the edit and cite a view showing it. On unseen rooms and object shapes, I would compare the trained model with its starting checkpoint on object localization and false alarms.
+\par
 \begingroup\footnotesize
 \setlength{\bibsep}{1.6pt}
 \bibliographystyle{ACM-Reference-Format}
