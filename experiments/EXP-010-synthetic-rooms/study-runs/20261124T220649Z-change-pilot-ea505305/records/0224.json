@@ -1,0 +1,67 @@
+{
+  "item_id": "room-10-3",
+  "kind": "change",
+  "room": 10,
+  "views": [
+    1,
+    2,
+    3
+  ],
+  "model": {
+    "tag": "qwen3.5:4b-q4_K_M",
+    "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04"
+  },
+  "prompt": "You are comparing two sets of images of the same room. Images 1 through 3 are BEFORE views. Images 4 through 6 are AFTER views. Within each set, the camera view numbers, in order, are: 1, 2, 3. Compare the two sets using visible evidence only. Return one JSON object with exactly these keys: `change_type`, `object`, `location`, `evidence_views`, `other_changes`. `change_type` must be one of `ADDED`, `REMOVED`, `NO_CHANGE`, or `CANNOT_TELL`. If an object was added or removed, describe the specific object and where it is visible, using enough accurate detail to distinguish it from similar objects. For a removal, give its BEFORE location. For an addition, give its AFTER location. Use an empty string for object or location if there is no answerable changed object. `evidence_views` is a list of the camera view numbers that support the answer. `other_changes` is a list of other changes only if clearly visible. If the images are insufficient, choose `CANNOT_TELL` rather than guessing. Do not infer changes from object category alone.",
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "seed": 20261124
+  },
+  "think": false,
+  "truncate_requested": false,
+  "started_at_utc": "2026-11-24T23:59:42.227+00:00",
+  "ordered_images": [
+    {
+      "path": "room-10/before/view-01.png",
+      "sha256": "24f2d60823043fe6c23be1f9aab0e977d260a5a32a39313ef72d81c55a075b2b",
+      "size_bytes": 714045
+    },
+    {
+      "path": "room-10/before/view-02.png",
+      "sha256": "e976e2dcdee6a02a28d9e9a23a12add50a146cbb205aac58a1e503d49722835e",
+      "size_bytes": 748996
+    },
+    {
+      "path": "room-10/before/view-03.png",
+      "sha256": "295629cc7cb3e115cb0e8e2e513443364e5f811a1b8091a77b6f51c353655dd8",
+      "size_bytes": 712791
+    },
+    {
+      "path": "room-10/after/view-01.png",
+      "sha256": "48c006e2fe25c5d8e9750f3613210e82931867bfcaafd26655b7fc0d175353a3",
+      "size_bytes": 713505
+    },
+    {
+      "path": "room-10/after/view-02.png",
+      "sha256": "a820733810923094474be00d969a3a7de920635e60155244773d15484849f976",
+      "size_bytes": 748795
+    },
+    {
+      "path": "room-10/after/view-03.png",
+      "sha256": "cfab9c1f7455c28cc4fa71d1bc727b0a93cb65284b101b310f9336f6d7199947",
+      "size_bytes": 712051
+    }
+  ],
+  "request_sha256": "888df66804445ae57bb91ccdcd1e6abddb2f644378d8fc53c4dc26b2d0a3b256",
+  "http_status": 200,
+  "raw_response_body": "{\"model\":\"qwen3.5:4b-q4_K_M\",\"created_at\":\"2026-11-24T23:59:55.634114Z\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"change_type\\\": \\\"REMOVED\\\",\\n  \\\"object\\\": \\\"A yellow rectangular cushion\\\",\\n  \\\"location\\\": \\\"\\\",\\n  \\\"evidence_views\\\": [1, 2, 3, 4, 5, 6],\\n  \\\"other_changes\\\": []\\n}\\n```\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":13364153958,\"load_duration\":2214250708,\"prompt_eval_count\":4016,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":9830645000,\"eval_count\":68,\"eval_duration\":1173836000}",
+  "raw_response_sha256": "52acca3ca8c264e562eac74c311855ca6afd11eb6d6d95dc083edd1dfb871e1b",
+  "done_reason": "stop",
+  "output_truncated": false,
+  "status": "ok",
+  "ended_at_utc": "2026-11-24T23:59:55.634+00:00",
+  "wall_seconds": 13.407626
+}

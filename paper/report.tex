@@ -1,0 +1,187 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[left=0.8in,right=0.8in,top=0.65in,bottom=0.65in]{geometry}
+\usepackage{graphicx,booktabs,tabularx,array}
+\usepackage[numbers,square]{natbib}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{23495C}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\usepackage{microtype,titlesec}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newcommand{\tableheading}[2]{\noindent\makebox[\linewidth][l]{\small\textbf{Table #1.} #2}\par\nobreak\vspace{2pt}}
+\titlespacing*{\section}{0pt}{8pt}{3pt}
+\titleformat{\section}{\Large\bfseries}{}{0pt}{}
+\newsavebox{\casebefore}
+\newlength{\caseimagewidth}
+\newlength{\casetablewidth}
+\newlength{\casemodelwidth}
+\newcommand{\caseanswer}[2]{%
+  \hbox to\casetablewidth{\makebox[\casemodelwidth][l]{\strut #1}#2\hfil}\vfil}
+\newcommand{\casepanel}[7]{%
+  \par\smallskip\begingroup
+  \setlength{\caseimagewidth}{0.255\linewidth}%
+  \setlength{\casetablewidth}{0.46\linewidth}%
+  \setlength{\casemodelwidth}{0.155\linewidth}%
+  \sbox{\casebefore}{\includegraphics[trim=#4,clip,width=\caseimagewidth]{figures/cases/#2}}%
+  {\large\bfseries #1\par}\vspace{2pt}%
+  {\small\sffamily
+    \hbox to\linewidth{\makebox[\caseimagewidth][l]{Before}\hfil
+      \makebox[\caseimagewidth][l]{#5}\hfil
+      \hbox to\casetablewidth{\makebox[\casemodelwidth][l]{Model}Primary answer\hfil}}}%
+  \nointerlineskip\vskip 3pt
+  \hbox to\linewidth{\usebox{\casebefore}\hfil
+    \includegraphics[trim=#4,clip,width=\caseimagewidth]{figures/cases/#3}\hfil
+    {\small\vbox to\ht\casebefore{\offinterlineskip
+      \hrule height 0.5pt\vfil #6\hrule height 0.5pt}}}%
+  \vskip 2pt{\small #7\par}%
+  \endgroup}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Detecting Object Changes Across Views\\of Synthetic Rooms\par}
+\vspace{4pt}
+Siddhesh Darak, Cornell University\\
+Specialization Project Final Report, Fall 2026
+\end{center}
+\begin{abstract}
+Can a model tell that a book is gone when the camera still shows its shelf? I tested four local vision-language models on ten edited Blender rooms. At five pairs of views, each model recognized all five additions and at most two of five removals. When I repeated identical images, 19 of 40 replies reported an edit. With ten pairs, the models identified the change, object and location together in one to five rooms each.
+
+\end{abstract}
+\noindent\href{https://github.com/siddarak/spec-fall26/tree/main/presentation}{Presentation materials}
+\section*{Background}
+CLEVR-Change tests captioning when viewpoint or lighting also changes~\cite{park2019}. SceneDiff studies edits across multiple views where objects can be hidden~\cite{wu2026}. Xie et al.\ register the same place across captures to verify whether an object remains~\cite{xie2026}. An empty shelf is evidence of removal only if the camera shows where the book stood.
+
+BLINK tests camera motion, and MuirBench includes multi-image questions the views leave unanswerable~\cite{fu2024,wang2025}. In \emph{Thinking in Blender}, a model builds an editable scene from one image~\cite{he2026}. I started with editable scenes to ask whether models could identify a known edit, the object and its location.
+
+\section*{Technical Approach}
+I inspected ten furnished Blender rooms. A script copied each scene and added one object in five rooms or removed one in the other five. It rendered 100 before and 100 after images at $800\times800$ pixels, with identical camera poses and settings within pairs. Fixed offsets around two or three starting angles produced both nearby and widely separated views. Hashes identify each submitted image.
+
+Each Ollama request started fresh. I gave each model the first 1, 3, 5, 7 or 10 views before the edit, followed by the matching after views. For one unchanged control I repeated the same five images. For another I supplied five different views of the original room and identified the different cameras in the prompt. Models could answer \emph{added}, \emph{removed}, \emph{no change} or \emph{cannot tell}, then give the object, location and supporting views.
+
+An OpenAI Codex assistant (the AI screener) knew the edits. It screened ten-pair inputs before reading those replies, then screened the remaining inputs before reading their replies. An edit was eligible when the submitted views showed its direction. The AI screener coded objects, locations and extra claims. After discussing aggregate results, I revisited disputed images in seven familiar rooms, described what I saw and judged anonymized object descriptions. I also used Codex for code and report editing.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}lX@{}}\toprule
+Measure & How I scored each reply\\\midrule
+Change label & Match to the scene edit on an eligible input. Invalid answers and abstentions count as misses.\\
+Primary joint score & Credit requires the right label, a uniquely identified object and the right location. A category match is scored separately.\\
+False alarm & Addition or removal reported on an unchanged room.\\
+Unsupported extras & Count further edits claimed beyond what the images and scene support.\\\bottomrule
+\end{tabularx}
+\end{center}
+\section*{Quantitative/Qualitative Results}
+I recorded 200 edited-room and 80 control replies. Before this run, a 20-image Qwen3-VL 4B request needed 20,795 context tokens, exceeding the 16,384 setting. I excluded it and the preceding Gemma reply. All 280 primary calls used a 32,768-token context and finished within the 256-token answer limit.
+
+My review raised eligible edited calls from 168 to 188. I identified the removal in Room 08 from camera 01 and in Room 06 from camera 03. All 20 newly eligible replies missed the direction. Twelve one-pair calls remained excluded. Two eligible replies were invalid, one edited and one control. I accepted 18 descriptions that identified a particular object by another name.
+
+\newpage
+\section*{Results by room and model}
+\begin{center}\small
+\tableheading{1}{Correct change labels per eligible room at each checkpoint.}
+\begin{tabularx}{\linewidth}{@{}Xccccc@{}}\toprule
+Model & 1 pair & 3 pairs & 5 pairs & 7 pairs & 10 pairs\\\midrule
+Gemma 4 E4B & 2/7 & 5/10 & 5/10 & 5/10 & 5/10\\
+Qwen3-VL 4B & 4/7 & 8/10 & 6/10 & 6/10 & 5/10\\
+Qwen3-VL 8B & 4/7 & 6/10 & 6/10 & 5/10 & 5/10\\
+Qwen3.5 4B & 5/7 & 8/10 & 7/10 & 7/10 & 6/10\\\bottomrule
+\end{tabularx}\par\medskip
+\tableheading{2}{Edited rooms and unchanged controls.}
+\begin{tabularx}{\linewidth}{@{}Xccccc@{}}\toprule
+ & \multicolumn{2}{c}{Correct at 5 pairs} & Correct at 10 pairs & \multicolumn{2}{c}{False alarms at 5 pairs}\\
+Model & Added & Removed & Type, object and place & Exact repeat & Other views\\\midrule
+Gemma 4 E4B & 5/5 & 0/5 & 1/10 & 9/10 & 10/10\\
+Qwen3-VL 4B & 5/5 & 1/5 & 4/10 & 5/10 & 8/10\\
+Qwen3-VL 8B & 5/5 & 1/5 & 5/10 & 3/10 & 5/10\\
+Qwen3.5 4B & 5/5 & 2/5 & 5/10 & 2/10 & 1/10\\\bottomrule
+\end{tabularx}
+\end{center}
+\begin{center}\small
+\tableheading{3}{Which models identified each room edit?}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ll cc cc cc cc@{}}\toprule
+ & & \multicolumn{2}{c}{Gemma 4 E4B} & \multicolumn{2}{c}{Qwen3-VL 4B} & \multicolumn{2}{c}{Qwen3-VL 8B} & \multicolumn{2}{c}{Qwen3.5 4B}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(l){9-10}
+Scene & Actual edit & 5 & 10 & 5 & 10 & 5 & 10 & 5 & 10\\\midrule
+01 Study & Added blue floor box & \textbf{Both} & \textbf{Both} & \textbf{Both} & \textbf{Both} & \textbf{Both} & \textbf{Both} & \textbf{Both} & \textbf{Both}\\
+02 Living & Removed cream mug & Miss & Miss & Type & Miss & Miss & Miss & Type & Type\\
+03 Bedroom & Added bedside box & Type & Type & \textbf{Both} & \textbf{Both} & \textbf{Both} & \textbf{Both} & \textbf{Both} & \textbf{Both}\\
+04 Kitchen & Removed fruit bowl & Miss & Miss & Miss & Miss & \textbf{Both} & Miss & \textbf{Both} & Miss\\
+05 Kitchen & Added pink book & Type & Type & Type & Type & Type & \textbf{Both} & \textbf{Both} & \textbf{Both}\\
+06 Living & Removed shelf book & Miss & Miss & Miss & Miss & Miss & Miss & Miss & Miss\\
+07 Study & Added floor box & \textbf{Both} & Type & Type & \textbf{Both} & \textbf{Both} & \textbf{Both} & \textbf{Both} & \textbf{Both}\\
+08 Bedroom & Removed slipper & Miss & Miss & Miss & Miss & Miss & Miss & Miss & Miss\\
+09 Kitchen/dining & Added yellow book & Type & Type & \textbf{Both} & \textbf{Both} & \textbf{Both} & \textbf{Both} & \textbf{Both} & \textbf{Both}\\
+10 Living & Removed sofa cushion & Miss & Miss & Miss & Miss & Miss & Miss & Miss & Miss\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Columns show 5 and 10 matched pairs. \textbf{Both} means the primary answer identified the direction and specific object. Type means direction only. Miss means wrong direction. The joint score in Table~2 also requires the correct location.
+
+\begin{center}\small
+\tableheading{4}{Five-pair classification counts pooled across four models.}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+Actual condition & Said added & Said removed & Said unchanged & Invalid\\\midrule
+Added & 20 & 0 & 0 & 0\\
+Removed & 8 & 4 & 8 & 0\\
+Unchanged, exact repeat & 17 & 2 & 21 & 0\\
+Unchanged, other views & 22 & 2 & 15 & 1\\\bottomrule
+\end{tabularx}
+\end{center}
+I chose these examples after reading the replies. Each shows one of five camera pairs beside the shortened primary answers.
+\casepanel{Room 01. A blue cube appeared beside the chair}{room01-before.png}{room01-after.png}{45bp 0bp 155bp 345bp}{After}{
+\caseanswer{Gemma 4 E4B}{Added blue cube}
+\caseanswer{Qwen3-VL 4B}{Added blue cube}
+\caseanswer{Qwen3-VL 8B}{Added light blue cube}
+\caseanswer{Qwen3.5 4B}{Added small blue cube}
+}{Camera 01. All four located the cube on the floor.}
+\newpage
+\section*{What the models reported}
+\casepanel{Room 02. A cream mug disappeared from the coffee table}{room02-before.png}{room02-after.png}{205bp 210bp 140bp 300bp}{After}{
+\caseanswer{Gemma 4 E4B}{Added green globe}
+\caseanswer{Qwen3-VL 4B}{Removed television}
+\caseanswer{Qwen3-VL 8B}{Added television}
+\caseanswer{Qwen3.5 4B}{Removed green plant}
+}{Camera 01. Two answers got the removal label right. None named the mug.}
+\casepanel{Room 05. A pink book appeared between two mugs}{room05-before.png}{room05-after.png}{300bp 230bp 150bp 340bp}{After}{
+\caseanswer{Gemma 4 E4B}{Added window}
+\caseanswer{Qwen3-VL 4B}{Added window}
+\caseanswer{Qwen3-VL 8B}{Added green sphere}
+\caseanswer{Qwen3.5 4B}{Added pink rectangular box}
+}{Camera 02. Qwen3.5 4B identified the item by color, shape and position. Qwen3-VL 8B mentioned a pink rectangular object among its additional observations and gave the sphere as its primary answer.}
+\casepanel{Room 06. One book disappeared from the shelf}{room06-before.png}{room06-after.png}{308bp 498bp 352bp 188bp}{After}{
+\caseanswer{Gemma 4 E4B}{Added bookshelf}
+\caseanswer{Qwen3-VL 4B}{Added bookshelf}
+\caseanswer{Qwen3-VL 8B}{Added bookshelf with books}
+\caseanswer{Qwen3.5 4B}{No change}
+}{Camera 03, enlarged. The pale spine marked \emph{I} is visible before the edit. I first saw the removal here. All four received this view.}
+\casepanel{Room 07. The same five images were shown twice}{room07-before.png}{room07-before.png}{70bp 120bp 70bp 120bp}{Repeated input}{
+\caseanswer{Gemma 4 E4B}{Added window}
+\caseanswer{Qwen3-VL 4B}{Added window}
+\caseanswer{Qwen3-VL 8B}{Added two green objects}
+\caseanswer{Qwen3.5 4B}{No change}
+}{Camera 01 from the exact-repeat control. Both panels come from the same file.}
+In a before-only inventory, 39 of 40 replies followed the eight-object format. All 40 finished within the answer limit. Every open-ended inventory reply had reached it.
+
+
+No eligible reply used the explicit abstention option. The AI screener counted 12 unsupported extra edits across 11 of the 188 eligible edited-room replies.
+\newpage
+\section*{Discussion}
+Across the 40 edited-room replies at five pairs, 24 got the direction right, 16 also identified the object and 15 also gave its location. In Room 04, Qwen3.5 4B described the missing fruit dish but left the location blank. At ten pairs, none of the 20 removal replies got both direction and object right.
+
+On exact repeats, 19 of 40 replies reported an edit. In Room 07 two models even agreed that a window had appeared. Both were wrong. With different views of unchanged rooms, false alarms rose to 24 of 40. Three models reported more, while Qwen3.5 4B reported fewer. The prompt wording changed with the cameras, so I cannot isolate a viewpoint effect.
+
+In Room 05 all four models correctly said something appeared, yet three named a window or sphere. Gemma answered \emph{added} in every edited room. At ten pairs Qwen3-VL 8B identified the pink object, yet both models that had identified the fruit bowl in Room 04 now missed its removal. Boxes appeared only as additions. Reversing edits on the same objects would make the directions comparable.
+
+I first called the Room 05 book a red box. Another angle helped me recognize it, and I judged pink closer to its color. I also called Room 10's yellow cushion a box on the sofa. The Blender book is a flat rectangular solid with no modeled pages. I accepted these descriptions when they picked out the item, kept category credit separate and assigned no numerical color grades.
+
+Qwen3-VL 4B went from eight correct rooms at three pairs to five at ten. The fixed order ties view count to camera identity. In Room 06 all four five-pair replies cited numbers above five despite the request for camera IDs 1 through 5. A correct answer could come from one revealing view. Ten rooms give little basis for ranking models. Another reviewer might judge visibility differently. Scoring inventory completeness or concision would require a list of visible objects and landmarks.
+
+\section*{Future Work}
+I would reverse each edit, shuffle the views and mark when the object or its former position is visible. I would then compare larger models on rooms with clutter, curved surfaces and partial occlusion. Giving each model a video and stills sampled from that video would test what continuous motion adds. Cases where separate views reveal the object's identity and location could test whether both clues matter.
+
+For training, I would use Blender's object identities and visibility masks to teach a model to match the same object across cameras. I would include unchanged pairs and reward answers that name the edit and cite a view showing it. On unseen rooms and object shapes, I would compare the trained model with its starting checkpoint on object localization and false alarms.
+\begingroup\footnotesize
+\setlength{\bibsep}{1.6pt}
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+\endgroup
+\end{document}

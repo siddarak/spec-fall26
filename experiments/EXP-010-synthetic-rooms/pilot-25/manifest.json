@@ -1,0 +1,452 @@
+{
+  "purpose": "Candidate earlier-view retention pilot; no scored items or VLM results yet",
+  "selection": "Seeded room-balanced sample; 2 views per room plus a third in 5 rooms; constrained visible-earlier/hidden-later paired views in rooms 2, 3, 5, 6, 8, 9, 10",
+  "seed": 20261124,
+  "room_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "image_count": 25,
+  "images": [
+    {
+      "room": 1,
+      "within_room_order": 1,
+      "camera": "interior_corner_01",
+      "camera_xyz_m": [
+        -2.2799999713897705,
+        -2.2799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-a/review-v3/room-01-study-v3-record.json",
+      "source_image": "batch-a/review-v3/room-01-study-interior_corner_01.png",
+      "pilot_image": "pilot-25/images/room_01_view_01.png",
+      "editable_scene": "batch-a/review-v3/room-01-study.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "7b22543e60cde792964e094f9e0bcd95389b020958809e65bf6c49415088cf6c"
+    },
+    {
+      "room": 1,
+      "within_room_order": 2,
+      "camera": "interior_corner_02",
+      "camera_xyz_m": [
+        2.2799999713897705,
+        -2.2799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-a/review-v3/room-01-study-v3-record.json",
+      "source_image": "batch-a/review-v3/room-01-study-interior_corner_02.png",
+      "pilot_image": "pilot-25/images/room_01_view_02.png",
+      "editable_scene": "batch-a/review-v3/room-01-study.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "0f0f6991a5113ef9fb986ec7be1815c8ccdadc894719760db57a4bca276f6da4"
+    },
+    {
+      "room": 1,
+      "within_room_order": 3,
+      "camera": "interior_corner_03",
+      "camera_xyz_m": [
+        2.2799999713897705,
+        2.2799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-a/review-v3/room-01-study-v3-record.json",
+      "source_image": "batch-a/review-v3/room-01-study-interior_corner_03.png",
+      "pilot_image": "pilot-25/images/room_01_view_03.png",
+      "editable_scene": "batch-a/review-v3/room-01-study.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "bfe87a53cc50df5c0c67d3c702a1de6b240ed8d8cb7c5d37894fce4e7df3ec77"
+    },
+    {
+      "room": 2,
+      "within_room_order": 1,
+      "camera": "interior_corner_01",
+      "camera_xyz_m": [
+        -2.2799999713897705,
+        -2.2799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-a/review-v3/room-02-living-v3-record.json",
+      "source_image": "batch-a/review-v3/room-02-living-interior_corner_01.png",
+      "pilot_image": "pilot-25/images/room_02_view_01.png",
+      "editable_scene": "batch-a/review-v3/room-02-living.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "700508da2538df9f2286d87fdf89015c31fdbc06516a122b0c88a365947c216c"
+    },
+    {
+      "room": 2,
+      "within_room_order": 2,
+      "camera": "interior_corner_03",
+      "camera_xyz_m": [
+        2.2799999713897705,
+        2.2799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-a/review-v3/room-02-living-v3-record.json",
+      "source_image": "batch-a/review-v3/room-02-living-interior_corner_03.png",
+      "pilot_image": "pilot-25/images/room_02_view_03.png",
+      "editable_scene": "batch-a/review-v3/room-02-living.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "9927fea5346a7bf03ae239c2d2056d01653b08b84220c2e1e4a531bdb580614d"
+    },
+    {
+      "room": 3,
+      "within_room_order": 1,
+      "camera": "interior_corner_04",
+      "camera_xyz_m": [
+        -2.2799999713897705,
+        2.2799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-a/review-v3/room-03-bedroom-v3-record.json",
+      "source_image": "batch-a/review-v3/room-03-bedroom-interior_corner_04.png",
+      "pilot_image": "pilot-25/images/room_03_view_04.png",
+      "editable_scene": "batch-a/review-v3/room-03-bedroom.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "3cc200b3e408c609b203004e38902a7054ec49512fbc4011a2e1ba87e87dd347"
+    },
+    {
+      "room": 3,
+      "within_room_order": 2,
+      "camera": "interior_corner_02",
+      "camera_xyz_m": [
+        2.2799999713897705,
+        -2.2799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-a/review-v3/room-03-bedroom-v3-record.json",
+      "source_image": "batch-a/review-v3/room-03-bedroom-interior_corner_02.png",
+      "pilot_image": "pilot-25/images/room_03_view_02.png",
+      "editable_scene": "batch-a/review-v3/room-03-bedroom.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "02dd76c49e5cb408a91fe3594c5cd3ad18546537dbc0e888e4183963792b6055"
+    },
+    {
+      "room": 3,
+      "within_room_order": 3,
+      "camera": "interior_corner_01",
+      "camera_xyz_m": [
+        -2.2799999713897705,
+        -2.2799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-a/review-v3/room-03-bedroom-v3-record.json",
+      "source_image": "batch-a/review-v3/room-03-bedroom-interior_corner_01.png",
+      "pilot_image": "pilot-25/images/room_03_view_01.png",
+      "editable_scene": "batch-a/review-v3/room-03-bedroom.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "dd9e339833f87b1beef6a908fb36e67504ce9e1a904451dcab3a9c8e3d63d49e"
+    },
+    {
+      "room": 4,
+      "within_room_order": 1,
+      "camera": "interior_corner_01",
+      "camera_xyz_m": [
+        -2.2799999713897705,
+        -2.2799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-a/review-v5/room-04-kitchen-v5-record.json",
+      "source_image": "batch-a/review-v5/room-04-kitchen-interior_corner_01.png",
+      "pilot_image": "pilot-25/images/room_04_view_01.png",
+      "editable_scene": "batch-a/review-v5/room-04-kitchen.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "12794a7964b76673e3f42825ddca1d62891544b41452a6920326999cc1cb7fd7"
+    },
+    {
+      "room": 4,
+      "within_room_order": 2,
+      "camera": "interior_corner_04",
+      "camera_xyz_m": [
+        -2.2799999713897705,
+        2.2799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-a/review-v5/room-04-kitchen-v5-record.json",
+      "source_image": "batch-a/review-v5/room-04-kitchen-interior_corner_04.png",
+      "pilot_image": "pilot-25/images/room_04_view_04.png",
+      "editable_scene": "batch-a/review-v5/room-04-kitchen.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "943b7259f7d68639a7b50ae35d67498c22bfdf2a9306210b7f878cf788b5a272"
+    },
+    {
+      "room": 5,
+      "within_room_order": 1,
+      "camera": "interior_corner_03",
+      "camera_xyz_m": [
+        2.2799999713897705,
+        1.7799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-b/review-v5/room05_kitchen-v5-record.json",
+      "source_image": "batch-b/review-v5/room05_kitchen-interior_corner_03.png",
+      "pilot_image": "pilot-25/images/room_05_view_03.png",
+      "editable_scene": "batch-b/review-v5/room05_kitchen.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "d700685239ad313d9fe10154ddcee97852e90b3749a7aeff9003113f029fc97e"
+    },
+    {
+      "room": 5,
+      "within_room_order": 2,
+      "camera": "interior_corner_01",
+      "camera_xyz_m": [
+        -2.2799999713897705,
+        -1.7799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-b/review-v5/room05_kitchen-v5-record.json",
+      "source_image": "batch-b/review-v5/room05_kitchen-interior_corner_01.png",
+      "pilot_image": "pilot-25/images/room_05_view_01.png",
+      "editable_scene": "batch-b/review-v5/room05_kitchen.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "338570240dd1751cec4c30246d24670bd2d7e65c2de56fc44ac9477f82dc2782"
+    },
+    {
+      "room": 6,
+      "within_room_order": 1,
+      "camera": "interior_corner_01",
+      "camera_xyz_m": [
+        -2.2799999713897705,
+        -1.7799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-b/review-v6/room06_living-v6-record.json",
+      "source_image": "batch-b/review-v6/room06_living-interior_corner_01.png",
+      "pilot_image": "pilot-25/images/room_06_view_01.png",
+      "editable_scene": "batch-b/review-v6/room06_living.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "98e6f514c0bceb1ec7f25d16414b9d4a46c0a1e1359adfd4101263daa6fc5d63"
+    },
+    {
+      "room": 6,
+      "within_room_order": 2,
+      "camera": "interior_corner_03",
+      "camera_xyz_m": [
+        2.2799999713897705,
+        1.7799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-b/review-v6/room06_living-v6-record.json",
+      "source_image": "batch-b/review-v6/room06_living-interior_corner_03.png",
+      "pilot_image": "pilot-25/images/room_06_view_03.png",
+      "editable_scene": "batch-b/review-v6/room06_living.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "3ad061d2b9d12d30a629df065593c4efcb7ba84dbadb0a142b364d6fb481ca4d"
+    },
+    {
+      "room": 6,
+      "within_room_order": 3,
+      "camera": "interior_corner_04",
+      "camera_xyz_m": [
+        0.5,
+        -0.20000000298023224,
+        1.600000023841858
+      ],
+      "source_record": "batch-b/review-v6/room06_living-v6-record.json",
+      "source_image": "batch-b/review-v6/room06_living-interior_corner_04.png",
+      "pilot_image": "pilot-25/images/room_06_view_04.png",
+      "editable_scene": "batch-b/review-v6/room06_living.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "224f35ff000bc437e92c3f09a83cf4b209d8e6a2303a1c0bc21724a83b14b641"
+    },
+    {
+      "room": 7,
+      "within_room_order": 1,
+      "camera": "interior_corner_04",
+      "camera_xyz_m": [
+        0.800000011920929,
+        1.850000023841858,
+        1.7000000476837158
+      ],
+      "source_record": "batch-b/review-v4/room07_study-v4-record.json",
+      "source_image": "batch-b/review-v4/room07_study-interior_corner_04.png",
+      "pilot_image": "pilot-25/images/room_07_view_04.png",
+      "editable_scene": "batch-b/review-v4/room07_study.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "f083d4fbfe6d153cfa628afde2907d7eddb490b105302f36cb9fa74eb502062c"
+    },
+    {
+      "room": 7,
+      "within_room_order": 2,
+      "camera": "interior_corner_01",
+      "camera_xyz_m": [
+        -2.2799999713897705,
+        -1.7799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-b/review-v4/room07_study-v4-record.json",
+      "source_image": "batch-b/review-v4/room07_study-interior_corner_01.png",
+      "pilot_image": "pilot-25/images/room_07_view_01.png",
+      "editable_scene": "batch-b/review-v4/room07_study.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "ff187f07bcca5c2a990a3557c970b56ea0fb55a590016ee2a6089591628ad311"
+    },
+    {
+      "room": 7,
+      "within_room_order": 3,
+      "camera": "interior_corner_03",
+      "camera_xyz_m": [
+        2.2799999713897705,
+        1.7799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-b/review-v4/room07_study-v4-record.json",
+      "source_image": "batch-b/review-v4/room07_study-interior_corner_03.png",
+      "pilot_image": "pilot-25/images/room_07_view_03.png",
+      "editable_scene": "batch-b/review-v4/room07_study.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "dc7ab48e49b86e5a29247054b59f6586939200cb7b6f35bce77ea97b8d14191b"
+    },
+    {
+      "room": 8,
+      "within_room_order": 1,
+      "camera": "interior_corner_01",
+      "camera_xyz_m": [
+        -1.149999976158142,
+        -1.899999976158142,
+        1.7000000476837158
+      ],
+      "source_record": "batch-c/review-v4/room_08_bedroom-v4-record.json",
+      "source_image": "batch-c/review-v4/room_08_bedroom-interior_corner_01.png",
+      "pilot_image": "pilot-25/images/room_08_view_01.png",
+      "editable_scene": "batch-c/review-v4/room_08_bedroom.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "ce3c8c915536b21dd73b030c3206fca24be988f685a682a7387420f6b7160b5a"
+    },
+    {
+      "room": 8,
+      "within_room_order": 2,
+      "camera": "interior_corner_04",
+      "camera_xyz_m": [
+        0.75,
+        1.850000023841858,
+        1.7000000476837158
+      ],
+      "source_record": "batch-c/review-v4/room_08_bedroom-v4-record.json",
+      "source_image": "batch-c/review-v4/room_08_bedroom-interior_corner_04.png",
+      "pilot_image": "pilot-25/images/room_08_view_04.png",
+      "editable_scene": "batch-c/review-v4/room_08_bedroom.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "f36a1cd4def5f2816f7f7ee094f3fe0b5fefa62d6818949d8a76013ab9157a0a"
+    },
+    {
+      "room": 9,
+      "within_room_order": 1,
+      "camera": "interior_corner_02",
+      "camera_xyz_m": [
+        2.7799999713897705,
+        -2.2799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-c/review-v4/room_09_kitchen_dining-v4-record.json",
+      "source_image": "batch-c/review-v4/room_09_kitchen_dining-interior_corner_02.png",
+      "pilot_image": "pilot-25/images/room_09_view_02.png",
+      "editable_scene": "batch-c/review-v4/room_09_kitchen_dining.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "2ee9fd0205a2f32181d3f438078ae10b98ae871a0eaee4c7ddd45c1e292d634e"
+    },
+    {
+      "room": 9,
+      "within_room_order": 2,
+      "camera": "interior_corner_01",
+      "camera_xyz_m": [
+        -0.699999988079071,
+        -1.7999999523162842,
+        1.7000000476837158
+      ],
+      "source_record": "batch-c/review-v4/room_09_kitchen_dining-v4-record.json",
+      "source_image": "batch-c/review-v4/room_09_kitchen_dining-interior_corner_01.png",
+      "pilot_image": "pilot-25/images/room_09_view_01.png",
+      "editable_scene": "batch-c/review-v4/room_09_kitchen_dining.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "64035188645c81732dd20a7e91225a02046a901604d1b0aba7e9f1e4b36c02cf"
+    },
+    {
+      "room": 9,
+      "within_room_order": 3,
+      "camera": "interior_corner_03",
+      "camera_xyz_m": [
+        2.7799999713897705,
+        2.2799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-c/review-v4/room_09_kitchen_dining-v4-record.json",
+      "source_image": "batch-c/review-v4/room_09_kitchen_dining-interior_corner_03.png",
+      "pilot_image": "pilot-25/images/room_09_view_03.png",
+      "editable_scene": "batch-c/review-v4/room_09_kitchen_dining.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "98b3e8252a742d41428c63202b61a6593896bcc127fe508ee4da3c5744dfadc8"
+    },
+    {
+      "room": 10,
+      "within_room_order": 1,
+      "camera": "interior_corner_02",
+      "camera_xyz_m": [
+        2.7799999713897705,
+        -2.2799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-c/review-v4/room_10_living_room-v4-record.json",
+      "source_image": "batch-c/review-v4/room_10_living_room-interior_corner_02.png",
+      "pilot_image": "pilot-25/images/room_10_view_02.png",
+      "editable_scene": "batch-c/review-v4/room_10_living_room.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "6a27b81cee58ad2cf9f31bfca5a9a5c9ffd11f485d1db0e4e9d40829eb0cdce4"
+    },
+    {
+      "room": 10,
+      "within_room_order": 2,
+      "camera": "interior_corner_03",
+      "camera_xyz_m": [
+        2.7799999713897705,
+        2.2799999713897705,
+        1.7200000286102295
+      ],
+      "source_record": "batch-c/review-v4/room_10_living_room-v4-record.json",
+      "source_image": "batch-c/review-v4/room_10_living_room-interior_corner_03.png",
+      "pilot_image": "pilot-25/images/room_10_view_03.png",
+      "editable_scene": "batch-c/review-v4/room_10_living_room.blend",
+      "width_px": 800,
+      "height_px": 800,
+      "sha256": "f71badccad0d5e61d1bb9f7d162a438816560309bf497ca28f28246b57127553"
+    }
+  ],
+  "limits": [
+    "Human image-only validation of the final questions is incomplete.",
+    "Text in Room 07 view 2 and Room 10 is not a valid scored item.",
+    "Room 1 view 4, Room 4 view 3, and Room 10 view 4 were excluded because walls or furniture block most of the image.",
+    "This is 10 independent rooms, not 25 independent scenes.",
+    "Earlier-view memory requires a sequential input protocol, not all images displayed at once."
+  ]
+}

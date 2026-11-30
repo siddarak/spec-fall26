@@ -1,0 +1,89 @@
+{
+  "item_id": "room-01-exact_repeat",
+  "kind": "exact_repeat",
+  "room": 1,
+  "views": [
+    1,
+    3,
+    5,
+    7,
+    9
+  ],
+  "model": {
+    "tag": "qwen3-vl:4b-instruct-q4_K_M",
+    "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+  },
+  "prompt": "You are comparing two sets of images of the same room. Images 1 through 5 are BEFORE views. Images 6 through 10 are AFTER views. Within each set, the camera view numbers, in order, are: 1, 3, 5, 7, 9. Compare the two sets using visible evidence only. Return one JSON object with exactly these keys: `change_type`, `object`, `location`, `evidence_views`, `other_changes`. `change_type` must be one of `ADDED`, `REMOVED`, `NO_CHANGE`, or `CANNOT_TELL`. If an object was added or removed, describe the specific object and where it is visible, using enough accurate detail to distinguish it from similar objects. For a removal, give its BEFORE location. For an addition, give its AFTER location. Use an empty string for object or location if there is no answerable changed object. `evidence_views` is a list of the camera view numbers that support the answer. `other_changes` is a list of other changes only if clearly visible. If the images are insufficient, choose `CANNOT_TELL` rather than guessing. Do not infer changes from object category alone.",
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "seed": 20261124
+  },
+  "think": false,
+  "truncate_requested": false,
+  "started_at_utc": "2026-11-24T22:14:15.890+00:00",
+  "ordered_images": [
+    {
+      "path": "room-01/before/view-01.png",
+      "sha256": "d1b0204cb6ffa004243a4c7938426657d67263c7363ed30cb2ba44de513b2cb9",
+      "size_bytes": 697431
+    },
+    {
+      "path": "room-01/before/view-03.png",
+      "sha256": "2a391816d73740118765b60b14bac46b47e15e26463505a01441833bfe358d3e",
+      "size_bytes": 747075
+    },
+    {
+      "path": "room-01/before/view-05.png",
+      "sha256": "8ef0414afe4411e326a41226483a16f0664d9888370bd58e90cf8f25b4cb8612",
+      "size_bytes": 697848
+    },
+    {
+      "path": "room-01/before/view-07.png",
+      "sha256": "2d3d3d726d523e998c37f812c1301b0a84ba2a25cc4d704fce8e3463d91b751d",
+      "size_bytes": 698101
+    },
+    {
+      "path": "room-01/before/view-09.png",
+      "sha256": "ffd7b3afeaabd8f05aefad164cef9efd4d26f9352a2ccd28a777d4e75773999b",
+      "size_bytes": 748222
+    },
+    {
+      "path": "room-01/before/view-01.png",
+      "sha256": "d1b0204cb6ffa004243a4c7938426657d67263c7363ed30cb2ba44de513b2cb9",
+      "size_bytes": 697431
+    },
+    {
+      "path": "room-01/before/view-03.png",
+      "sha256": "2a391816d73740118765b60b14bac46b47e15e26463505a01441833bfe358d3e",
+      "size_bytes": 747075
+    },
+    {
+      "path": "room-01/before/view-05.png",
+      "sha256": "8ef0414afe4411e326a41226483a16f0664d9888370bd58e90cf8f25b4cb8612",
+      "size_bytes": 697848
+    },
+    {
+      "path": "room-01/before/view-07.png",
+      "sha256": "2d3d3d726d523e998c37f812c1301b0a84ba2a25cc4d704fce8e3463d91b751d",
+      "size_bytes": 698101
+    },
+    {
+      "path": "room-01/before/view-09.png",
+      "sha256": "ffd7b3afeaabd8f05aefad164cef9efd4d26f9352a2ccd28a777d4e75773999b",
+      "size_bytes": 748222
+    }
+  ],
+  "request_sha256": "258a936948847fd4fa73c04f71a060b693cd8a96dd8beea55dc751663155ea5b",
+  "http_status": 200,
+  "raw_response_body": "{\"model\":\"qwen3-vl:4b-instruct-q4_K_M\",\"created_at\":\"2026-11-24T22:14:54.527553Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"change_type\\\": \\\"ADDED\\\",\\n  \\\"object\\\": \\\"large beige cabinet\\\",\\n  \\\"location\\\": \\\"left side of the room, behind the table and chair\\\",\\n  \\\"evidence_views\\\": [\\n    3,\\n    8\\n  ],\\n  \\\"other_changes\\\": []\\n}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":38584088209,\"load_duration\":2650558667,\"prompt_eval_count\":10517,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":34393006000,\"eval_count\":61,\"eval_duration\":1226823000}",
+  "raw_response_sha256": "91baea7ab7766fb1d89d7dc7062823a72a1955e5106e98a5df95df22de840602",
+  "done_reason": "stop",
+  "output_truncated": false,
+  "status": "ok",
+  "ended_at_utc": "2026-11-24T22:14:54.530+00:00",
+  "wall_seconds": 38.640655
+}

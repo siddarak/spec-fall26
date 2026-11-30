@@ -1,0 +1,45 @@
+{
+  "item_id": "room-02-1",
+  "kind": "change",
+  "room": 2,
+  "views": [
+    1
+  ],
+  "model": {
+    "tag": "qwen3.5:4b-q4_K_M",
+    "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04"
+  },
+  "prompt": "You are comparing two sets of images of the same room. Images 1 through 1 are BEFORE views. Images 2 through 2 are AFTER views. Within each set, the camera view numbers, in order, are: 1. Compare the two sets using visible evidence only. Return one JSON object with exactly these keys: `change_type`, `object`, `location`, `evidence_views`, `other_changes`. `change_type` must be one of `ADDED`, `REMOVED`, `NO_CHANGE`, or `CANNOT_TELL`. If an object was added or removed, describe the specific object and where it is visible, using enough accurate detail to distinguish it from similar objects. For a removal, give its BEFORE location. For an addition, give its AFTER location. Use an empty string for object or location if there is no answerable changed object. `evidence_views` is a list of the camera view numbers that support the answer. `other_changes` is a list of other changes only if clearly visible. If the images are insufficient, choose `CANNOT_TELL` rather than guessing. Do not infer changes from object category alone.",
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "seed": 20261124
+  },
+  "think": false,
+  "truncate_requested": false,
+  "started_at_utc": "2026-11-24T22:18:55.647+00:00",
+  "ordered_images": [
+    {
+      "path": "room-02/before/view-01.png",
+      "sha256": "dba034a6803d935c9c1c28b06529a1b4436dda44172e2fb059a6476fea078400",
+      "size_bytes": 749082
+    },
+    {
+      "path": "room-02/after/view-01.png",
+      "sha256": "4a613e9ea500d110e85cb49ce035ba170833f045743a6824ea1d2b438bc20c95",
+      "size_bytes": 748499
+    }
+  ],
+  "request_sha256": "32cde72b290ad25c7e7bbaeff587d7eda8a16983efe04a84507e9d13405eeabf",
+  "http_status": 200,
+  "raw_response_body": "{\"model\":\"qwen3.5:4b-q4_K_M\",\"created_at\":\"2026-11-24T22:19:01.990586Z\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"change_type\\\": \\\"NO_CHANGE\\\",\\n  \\\"object\\\": \\\"\\\",\\n  \\\"location\\\": \\\"\\\",\\n  \\\"evidence_views\\\": [1, 2],\\n  \\\"other_changes\\\": []\\n}\\n```\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":6321271583,\"load_duration\":1877386083,\"prompt_eval_count\":1502,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":3513526000,\"eval_count\":51,\"eval_duration\":856339000}",
+  "raw_response_sha256": "bd435df95b5a7d75128768be6976191c877bf405dae88583a386da60bf81f335",
+  "done_reason": "stop",
+  "output_truncated": false,
+  "status": "ok",
+  "ended_at_utc": "2026-11-24T22:19:01.991+00:00",
+  "wall_seconds": 6.34388
+}

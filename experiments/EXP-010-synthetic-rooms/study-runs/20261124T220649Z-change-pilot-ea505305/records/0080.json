@@ -1,0 +1,67 @@
+{
+  "item_id": "room-04-3",
+  "kind": "change",
+  "room": 4,
+  "views": [
+    1,
+    2,
+    3
+  ],
+  "model": {
+    "tag": "qwen3.5:4b-q4_K_M",
+    "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04"
+  },
+  "prompt": "You are comparing two sets of images of the same room. Images 1 through 3 are BEFORE views. Images 4 through 6 are AFTER views. Within each set, the camera view numbers, in order, are: 1, 2, 3. Compare the two sets using visible evidence only. Return one JSON object with exactly these keys: `change_type`, `object`, `location`, `evidence_views`, `other_changes`. `change_type` must be one of `ADDED`, `REMOVED`, `NO_CHANGE`, or `CANNOT_TELL`. If an object was added or removed, describe the specific object and where it is visible, using enough accurate detail to distinguish it from similar objects. For a removal, give its BEFORE location. For an addition, give its AFTER location. Use an empty string for object or location if there is no answerable changed object. `evidence_views` is a list of the camera view numbers that support the answer. `other_changes` is a list of other changes only if clearly visible. If the images are insufficient, choose `CANNOT_TELL` rather than guessing. Do not infer changes from object category alone.",
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "seed": 20261124
+  },
+  "think": false,
+  "truncate_requested": false,
+  "started_at_utc": "2026-11-24T22:43:28.682+00:00",
+  "ordered_images": [
+    {
+      "path": "room-04/before/view-01.png",
+      "sha256": "719a1f678f5818590183c4abf72da4050f0790871b438132873db95047eeaa6d",
+      "size_bytes": 758175
+    },
+    {
+      "path": "room-04/before/view-02.png",
+      "sha256": "7cea23afe694f1e21c5a0768c5e7da685a557ced6b4a5da3522e3bd34d5c1307",
+      "size_bytes": 609700
+    },
+    {
+      "path": "room-04/before/view-03.png",
+      "sha256": "35570ff5d7371553a803be9c8ec4dc3a617400a2618e95fe6cf7e5b7eed38d7e",
+      "size_bytes": 748283
+    },
+    {
+      "path": "room-04/after/view-01.png",
+      "sha256": "41022427c8516e2fc3f3e4b584ccabfa828f4e8c1fa33799a3feb430f11e2335",
+      "size_bytes": 753799
+    },
+    {
+      "path": "room-04/after/view-02.png",
+      "sha256": "703af8f943f1a7be38ba184364e071b4c6636810f792046b7ca9a187cd6385fa",
+      "size_bytes": 607828
+    },
+    {
+      "path": "room-04/after/view-03.png",
+      "sha256": "1e33bb9526a89fef59e3a3b5740f9dc662f3896ce9dd52b43e794b4b5551d0c1",
+      "size_bytes": 744623
+    }
+  ],
+  "request_sha256": "de3ac7396acf1707edd357c74402c6938180661d6e3c616abbc8a32a3c958adc",
+  "http_status": 200,
+  "raw_response_body": "{\"model\":\"qwen3.5:4b-q4_K_M\",\"created_at\":\"2026-11-24T22:43:42.819172Z\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"change_type\\\": \\\"REMOVED\\\",\\n  \\\"object\\\": \\\"A white plate with three fruit-like objects (two pink, one green) on it.\\\",\\n  \\\"location\\\": \\\"On the dining table in the center of the room.\\\",\\n  \\\"evidence_views\\\": [1, 2, 3, 4, 5, 6],\\n  \\\"other_changes\\\": []\\n}\\n```\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":14098844084,\"load_duration\":2205014209,\"prompt_eval_count\":4016,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":10118900000,\"eval_count\":92,\"eval_duration\":1631861000}",
+  "raw_response_sha256": "dd84bf3038c2b547ff72028a7924cd98b1dfc7cf5a633263563979b603b96444",
+  "done_reason": "stop",
+  "output_truncated": false,
+  "status": "ok",
+  "ended_at_utc": "2026-11-24T22:43:42.819+00:00",
+  "wall_seconds": 14.137266
+}

@@ -1,0 +1,144 @@
+{
+  "item_id": "room-01-10",
+  "kind": "change",
+  "room": 1,
+  "views": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "model": {
+    "tag": "qwen3-vl:8b-instruct-q4_K_M",
+    "digest": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb"
+  },
+  "prompt": "You are comparing two sets of images of the same room. Images 1 through 10 are BEFORE views. Images 11 through 20 are AFTER views. Within each set, the camera view numbers, in order, are: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. Compare the two sets using visible evidence only. Return one JSON object with exactly these keys: `change_type`, `object`, `location`, `evidence_views`, `other_changes`. `change_type` must be one of `ADDED`, `REMOVED`, `NO_CHANGE`, or `CANNOT_TELL`. If an object was added or removed, describe the specific object and where it is visible, using enough accurate detail to distinguish it from similar objects. For a removal, give its BEFORE location. For an addition, give its AFTER location. Use an empty string for object or location if there is no answerable changed object. `evidence_views` is a list of the camera view numbers that support the answer. `other_changes` is a list of other changes only if clearly visible. If the images are insufficient, choose `CANNOT_TELL` rather than guessing. Do not infer changes from object category alone.",
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "seed": 20261124
+  },
+  "think": false,
+  "truncate_requested": false,
+  "started_at_utc": "2026-11-24T21:15:00.175+00:00",
+  "ordered_images": [
+    {
+      "path": "room-01/before/view-01.png",
+      "sha256": "d1b0204cb6ffa004243a4c7938426657d67263c7363ed30cb2ba44de513b2cb9",
+      "size_bytes": 697431
+    },
+    {
+      "path": "room-01/before/view-02.png",
+      "sha256": "027b02025a391e57fa2479362902daf255cf721ec5ac5880dede0276a49a2ccd",
+      "size_bytes": 699084
+    },
+    {
+      "path": "room-01/before/view-03.png",
+      "sha256": "2a391816d73740118765b60b14bac46b47e15e26463505a01441833bfe358d3e",
+      "size_bytes": 747075
+    },
+    {
+      "path": "room-01/before/view-04.png",
+      "sha256": "dbc436d626dd3ecefc71d858a793d73455f7ea39eb467966f0cb891ba8868868",
+      "size_bytes": 699535
+    },
+    {
+      "path": "room-01/before/view-05.png",
+      "sha256": "8ef0414afe4411e326a41226483a16f0664d9888370bd58e90cf8f25b4cb8612",
+      "size_bytes": 697848
+    },
+    {
+      "path": "room-01/before/view-06.png",
+      "sha256": "e45d072bebde2beb6bf44ae18a35bfee718ee33ff5583d6d0b5368eaff1f702d",
+      "size_bytes": 742904
+    },
+    {
+      "path": "room-01/before/view-07.png",
+      "sha256": "2d3d3d726d523e998c37f812c1301b0a84ba2a25cc4d704fce8e3463d91b751d",
+      "size_bytes": 698101
+    },
+    {
+      "path": "room-01/before/view-08.png",
+      "sha256": "564720a2b1f09dd89bef07de410ceed7f3d421afbb6158703854ed65025eab94",
+      "size_bytes": 700859
+    },
+    {
+      "path": "room-01/before/view-09.png",
+      "sha256": "ffd7b3afeaabd8f05aefad164cef9efd4d26f9352a2ccd28a777d4e75773999b",
+      "size_bytes": 748222
+    },
+    {
+      "path": "room-01/before/view-10.png",
+      "sha256": "df59ffc4b86985db4e6bb5d48f992d5150d66867ca7b8a63e7b3be5e49f7219a",
+      "size_bytes": 701156
+    },
+    {
+      "path": "room-01/after/view-01.png",
+      "sha256": "7aa5c0afa6608a4093c936ec49aae3f9da0a12eff8ace0e749e12e628909076e",
+      "size_bytes": 708005
+    },
+    {
+      "path": "room-01/after/view-02.png",
+      "sha256": "318b02129522fed46f86d935b5a189926adb1917c1310af168310fafded0ba0b",
+      "size_bytes": 700933
+    },
+    {
+      "path": "room-01/after/view-03.png",
+      "sha256": "7b6cdd6f9e325b8f03c3d3c691fc9512f51589a831728afb1108c1337b537a01",
+      "size_bytes": 747367
+    },
+    {
+      "path": "room-01/after/view-04.png",
+      "sha256": "06984359e3db2dc670d25a5f9a376447b80c0b9431ab8e34e3d8a0cada602d5c",
+      "size_bytes": 710481
+    },
+    {
+      "path": "room-01/after/view-05.png",
+      "sha256": "34dbcb3c2e4755877fc41beb7f35d716e618b47a69c7a6eb277ef6039a1370b6",
+      "size_bytes": 699820
+    },
+    {
+      "path": "room-01/after/view-06.png",
+      "sha256": "8128b83c88e86c91a5a4a3deb7e7d082ceddae09d513eca7d924c0c35be5f167",
+      "size_bytes": 743202
+    },
+    {
+      "path": "room-01/after/view-07.png",
+      "sha256": "3cf02bd7a93c85e777f7db0ec2d19878e0762aadd874732895db64a80373186a",
+      "size_bytes": 709502
+    },
+    {
+      "path": "room-01/after/view-08.png",
+      "sha256": "1b93caeebc556aebeec66f977308f540bd2703334115f8ad896c034f929da2f7",
+      "size_bytes": 702598
+    },
+    {
+      "path": "room-01/after/view-09.png",
+      "sha256": "61ec1e0872bd49dd2067846c75be231ed8c6b7c23b56e6a783c99bc5ed4425c1",
+      "size_bytes": 748452
+    },
+    {
+      "path": "room-01/after/view-10.png",
+      "sha256": "af70848c0129e2038b1e0734163a6c113dac5c3036e71cc9f8f3dfa30d002fda",
+      "size_bytes": 711337
+    }
+  ],
+  "request_sha256": "61e7cecee375d7b145e013cb12c9b4e2c30647104c59ec569aba4a638d2839c5",
+  "http_status": 200,
+  "raw_response_body": "{\"model\":\"qwen3-vl:8b-instruct-q4_K_M\",\"created_at\":\"2026-11-24T21:17:11.005522Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"change_type\\\": \\\"ADDED\\\",\\n    \\\"object\\\": \\\"a light blue cube\\\",\\n    \\\"location\\\": \\\"on the floor in the foreground, to the left of the chair\\\",\\n    \\\"evidence_views\\\": [\\n        11,\\n        14,\\n        17,\\n        20\\n    ],\\n    \\\"other_changes\\\": []\\n}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":130720989459,\"load_duration\":3331508959,\"prompt_eval_count\":20795,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":124009038000,\"eval_count\":76,\"eval_duration\":2726798000}",
+  "raw_response_sha256": "c316748390bda4850e64a0f515473475554aaf09c2cd2752e2c921bb3dff4d64",
+  "done_reason": "stop",
+  "output_truncated": false,
+  "status": "ok",
+  "ended_at_utc": "2026-11-24T21:17:11.006+00:00",
+  "wall_seconds": 130.831267
+}

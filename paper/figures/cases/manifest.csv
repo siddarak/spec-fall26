@@ -1,0 +1,10 @@
+figure_file,original_model_input,sha256,room,illustrated_camera,condition,input_pairs
+room01-before.png,experiments/EXP-010-synthetic-rooms/change-pairs/image-only/ten-view-pilot/room-01/before/view-01.png,d1b0204cb6ffa004243a4c7938426657d67263c7363ed30cb2ba44de513b2cb9,1,1,EDITED,5
+room01-after.png,experiments/EXP-010-synthetic-rooms/change-pairs/image-only/ten-view-pilot/room-01/after/view-01.png,7aa5c0afa6608a4093c936ec49aae3f9da0a12eff8ace0e749e12e628909076e,1,1,EDITED,5
+room02-before.png,experiments/EXP-010-synthetic-rooms/change-pairs/image-only/ten-view-pilot/room-02/before/view-01.png,dba034a6803d935c9c1c28b06529a1b4436dda44172e2fb059a6476fea078400,2,1,EDITED,5
+room02-after.png,experiments/EXP-010-synthetic-rooms/change-pairs/image-only/ten-view-pilot/room-02/after/view-01.png,4a613e9ea500d110e85cb49ce035ba170833f045743a6824ea1d2b438bc20c95,2,1,EDITED,5
+room05-before.png,experiments/EXP-010-synthetic-rooms/change-pairs/image-only/ten-view-pilot/room-05/before/view-02.png,a24f1a99c4ff74397b5ed26d22b79582ab36a6eb433e97ab1fdbb7e00978db58,5,2,EDITED,5
+room05-after.png,experiments/EXP-010-synthetic-rooms/change-pairs/image-only/ten-view-pilot/room-05/after/view-02.png,d82d86e21cb22643bf26d244ba720efdfa7a0b3da4795b71c0c5034014ad23cb,5,2,EDITED,5
+room06-before.png,experiments/EXP-010-synthetic-rooms/change-pairs/image-only/ten-view-pilot/room-06/before/view-03.png,2c548cb4de92b24a927c69ea8d31c4e1ce07350dd3b43b05f7ac0c0d8a1148bd,6,3,EDITED,5
+room06-after.png,experiments/EXP-010-synthetic-rooms/change-pairs/image-only/ten-view-pilot/room-06/after/view-03.png,ff642548bc9304570560dab01fbb7f75a7b6eafad395f694a184c51cfe8c1b16,6,3,EDITED,5
+room07-before.png,experiments/EXP-010-synthetic-rooms/change-pairs/image-only/ten-view-pilot/room-07/before/view-01.png,19e90f7cfde50285788322f82ddb29574ca01d6a6ae427a89e67f36e0984bd56,7,1,NO_CHANGE_EXACT_REPEAT,5

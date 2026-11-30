@@ -1,0 +1,111 @@
+{
+  "item_id": "room-06-7",
+  "kind": "change",
+  "room": 6,
+  "views": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "model": {
+    "tag": "qwen3-vl:8b-instruct-q4_K_M",
+    "digest": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb"
+  },
+  "prompt": "You are comparing two sets of images of the same room. Images 1 through 7 are BEFORE views. Images 8 through 14 are AFTER views. Within each set, the camera view numbers, in order, are: 1, 2, 3, 4, 5, 6, 7. Compare the two sets using visible evidence only. Return one JSON object with exactly these keys: `change_type`, `object`, `location`, `evidence_views`, `other_changes`. `change_type` must be one of `ADDED`, `REMOVED`, `NO_CHANGE`, or `CANNOT_TELL`. If an object was added or removed, describe the specific object and where it is visible, using enough accurate detail to distinguish it from similar objects. For a removal, give its BEFORE location. For an addition, give its AFTER location. Use an empty string for object or location if there is no answerable changed object. `evidence_views` is a list of the camera view numbers that support the answer. `other_changes` is a list of other changes only if clearly visible. If the images are insufficient, choose `CANNOT_TELL` rather than guessing. Do not infer changes from object category alone.",
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "seed": 20261124
+  },
+  "think": false,
+  "truncate_requested": false,
+  "started_at_utc": "2026-11-24T23:10:55.370+00:00",
+  "ordered_images": [
+    {
+      "path": "room-06/before/view-01.png",
+      "sha256": "f56e1d1f6fea425cd3684cd12d21b72e12208af120ce3788d543df4f32c41170",
+      "size_bytes": 748230
+    },
+    {
+      "path": "room-06/before/view-02.png",
+      "sha256": "7c64bba464b6ba5e2b9139254517150b1e3c61ada8049cc908ce8f6760bc4206",
+      "size_bytes": 777412
+    },
+    {
+      "path": "room-06/before/view-03.png",
+      "sha256": "2c548cb4de92b24a927c69ea8d31c4e1ce07350dd3b43b05f7ac0c0d8a1148bd",
+      "size_bytes": 719073
+    },
+    {
+      "path": "room-06/before/view-04.png",
+      "sha256": "5c9350fa20036d4006e2ca954f2dff79ff0f7833f802ba3ee521c05b3800ab3c",
+      "size_bytes": 794363
+    },
+    {
+      "path": "room-06/before/view-05.png",
+      "sha256": "bb14a41b0ffab5564aa9dbb925cac3716774f9e1d5acf6df5af414ef9b0dc5a3",
+      "size_bytes": 775996
+    },
+    {
+      "path": "room-06/before/view-06.png",
+      "sha256": "148dc61b2fdc505cd0f04ad34cd581d909b6e2bd3bbeb5c57c1f82d24568b4b0",
+      "size_bytes": 721734
+    },
+    {
+      "path": "room-06/before/view-07.png",
+      "sha256": "6670224f483c25d0d1428efa541d3e68d4b1b94c6f019b1c7403bf6f9273feb0",
+      "size_bytes": 740375
+    },
+    {
+      "path": "room-06/after/view-01.png",
+      "sha256": "79a3525c6e569b6cb563b52f6a45c57e56a26e123ffc84afad742a08b30fbede",
+      "size_bytes": 748208
+    },
+    {
+      "path": "room-06/after/view-02.png",
+      "sha256": "c85a08964c67f1434ea570d0ca8311e1b3b3083d776daf3357881a9e01a27028",
+      "size_bytes": 777250
+    },
+    {
+      "path": "room-06/after/view-03.png",
+      "sha256": "ff642548bc9304570560dab01fbb7f75a7b6eafad395f694a184c51cfe8c1b16",
+      "size_bytes": 718669
+    },
+    {
+      "path": "room-06/after/view-04.png",
+      "sha256": "f8f677d9e612fa1079302983f2ddd3a1840990f804caf13155fc84e1d95c98b4",
+      "size_bytes": 794363
+    },
+    {
+      "path": "room-06/after/view-05.png",
+      "sha256": "b006be7ff210a6600a54ce1ef814545739b2ca5d0ff6ba2d8289e6f5643a551b",
+      "size_bytes": 775810
+    },
+    {
+      "path": "room-06/after/view-06.png",
+      "sha256": "e1b3fba23b80cf1855ffd632082115e74e6f7f5eb6e27cf9c13a2ad862836201",
+      "size_bytes": 721667
+    },
+    {
+      "path": "room-06/after/view-07.png",
+      "sha256": "80f956efc39c5fd874dedb1f28b3e624e07779791d7bf89214ba8055a7254608",
+      "size_bytes": 740466
+    }
+  ],
+  "request_sha256": "10433080f6cb3c2f9731f256fd801b039a3c9cf2b052514e96817ef83f2cd4a7",
+  "http_status": 200,
+  "raw_response_body": "{\"model\":\"qwen3-vl:8b-instruct-q4_K_M\",\"created_at\":\"2026-11-24T23:12:21.752696Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n    \\\"change_type\\\": \\\"ADDED\\\",\\n    \\\"object\\\": \\\"bookshelf with colorful books\\\",\\n    \\\"location\\\": \\\"against the right wall, next to the sofa\\\",\\n    \\\"evidence_views\\\": [2, 5, 8, 11, 12, 14],\\n    \\\"other_changes\\\": []\\n}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":86276831708,\"load_duration\":4068667583,\"prompt_eval_count\":14627,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":79483905000,\"eval_count\":71,\"eval_duration\":2242387000}",
+  "raw_response_sha256": "6a39b62c60f34ce1901d792dbafe7e39e1322cf2428e9d526470786579e52040",
+  "done_reason": "stop",
+  "output_truncated": false,
+  "status": "ok",
+  "ended_at_utc": "2026-11-24T23:12:21.754+00:00",
+  "wall_seconds": 86.384596
+}

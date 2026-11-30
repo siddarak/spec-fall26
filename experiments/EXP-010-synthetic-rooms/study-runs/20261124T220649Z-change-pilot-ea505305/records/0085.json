@@ -1,0 +1,111 @@
+{
+  "item_id": "room-04-7",
+  "kind": "change",
+  "room": 4,
+  "views": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "model": {
+    "tag": "gemma4:e4b-it-q4_K_M",
+    "digest": "dc35e8d9c6061baa6f0fa870975ab6932e2542b579b13ea0f199fa4bb7300c9c"
+  },
+  "prompt": "You are comparing two sets of images of the same room. Images 1 through 7 are BEFORE views. Images 8 through 14 are AFTER views. Within each set, the camera view numbers, in order, are: 1, 2, 3, 4, 5, 6, 7. Compare the two sets using visible evidence only. Return one JSON object with exactly these keys: `change_type`, `object`, `location`, `evidence_views`, `other_changes`. `change_type` must be one of `ADDED`, `REMOVED`, `NO_CHANGE`, or `CANNOT_TELL`. If an object was added or removed, describe the specific object and where it is visible, using enough accurate detail to distinguish it from similar objects. For a removal, give its BEFORE location. For an addition, give its AFTER location. Use an empty string for object or location if there is no answerable changed object. `evidence_views` is a list of the camera view numbers that support the answer. `other_changes` is a list of other changes only if clearly visible. If the images are insufficient, choose `CANNOT_TELL` rather than guessing. Do not infer changes from object category alone.",
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "seed": 20261124
+  },
+  "think": false,
+  "truncate_requested": false,
+  "started_at_utc": "2026-11-24T22:46:02.284+00:00",
+  "ordered_images": [
+    {
+      "path": "room-04/before/view-01.png",
+      "sha256": "719a1f678f5818590183c4abf72da4050f0790871b438132873db95047eeaa6d",
+      "size_bytes": 758175
+    },
+    {
+      "path": "room-04/before/view-02.png",
+      "sha256": "7cea23afe694f1e21c5a0768c5e7da685a557ced6b4a5da3522e3bd34d5c1307",
+      "size_bytes": 609700
+    },
+    {
+      "path": "room-04/before/view-03.png",
+      "sha256": "35570ff5d7371553a803be9c8ec4dc3a617400a2618e95fe6cf7e5b7eed38d7e",
+      "size_bytes": 748283
+    },
+    {
+      "path": "room-04/before/view-04.png",
+      "sha256": "18b6fb65a983fdade7bdbe96d2833063082cdd0e1f69de1808706b3b8f91b0c6",
+      "size_bytes": 614018
+    },
+    {
+      "path": "room-04/before/view-05.png",
+      "sha256": "3ffef7b05d128ba9b585c05cd81b2a1b0a4218f689efa115d9b94d35833ad242",
+      "size_bytes": 762208
+    },
+    {
+      "path": "room-04/before/view-06.png",
+      "sha256": "d975e64026b5ba24132ed5ba6df898f0db32c9c649415013877fe66a89915165",
+      "size_bytes": 604566
+    },
+    {
+      "path": "room-04/before/view-07.png",
+      "sha256": "f3e7002549fcd8cf321e6b2f0e012427adf47eb36e0f83dc799ea2126d42cf43",
+      "size_bytes": 734424
+    },
+    {
+      "path": "room-04/after/view-01.png",
+      "sha256": "41022427c8516e2fc3f3e4b584ccabfa828f4e8c1fa33799a3feb430f11e2335",
+      "size_bytes": 753799
+    },
+    {
+      "path": "room-04/after/view-02.png",
+      "sha256": "703af8f943f1a7be38ba184364e071b4c6636810f792046b7ca9a187cd6385fa",
+      "size_bytes": 607828
+    },
+    {
+      "path": "room-04/after/view-03.png",
+      "sha256": "1e33bb9526a89fef59e3a3b5740f9dc662f3896ce9dd52b43e794b4b5551d0c1",
+      "size_bytes": 744623
+    },
+    {
+      "path": "room-04/after/view-04.png",
+      "sha256": "ae0e212dba89acbbe0c97b475abfdd87a3fca846be0f16e1fc1f4efa7b0523c3",
+      "size_bytes": 612106
+    },
+    {
+      "path": "room-04/after/view-05.png",
+      "sha256": "965d8bade0a8bd742a8f76564534e4c633c88f84ba3edfd326a7d7d3fe72bba8",
+      "size_bytes": 758042
+    },
+    {
+      "path": "room-04/after/view-06.png",
+      "sha256": "e3dd1909b13cfefba8d50ec8681267b64aca576a682ce5f3de38243fdc814ef3",
+      "size_bytes": 602760
+    },
+    {
+      "path": "room-04/after/view-07.png",
+      "sha256": "ef7adaf5a713d74aea88a217df1207d09d011bd24f8978d19aacd7a034b75f0b",
+      "size_bytes": 730123
+    }
+  ],
+  "request_sha256": "8d1aef027596ae5e07813dc0edf289d1a19e71d5a07f3e4067790641f599115a",
+  "http_status": 200,
+  "raw_response_body": "{\"model\":\"gemma4:e4b-it-q4_K_M\",\"created_at\":\"2026-11-24T22:46:19.231024Z\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"change_type\\\": \\\"ADDED\\\",\\n  \\\"object\\\": \\\"a light blue chair\\\",\\n  \\\"location\\\": \\\"at the dining table, on the left side\\\",\\n  \\\"evidence_views\\\": [\\n    \\\"12\\\",\\n    \\\"13\\\",\\n    \\\"14\\\"\\n  ],\\n  \\\"other_changes\\\": []\\n}\\n```\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":16881886875,\"load_duration\":4524363000,\"prompt_eval_count\":4345,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":10887928000,\"eval_count\":83,\"eval_duration\":1059663000}",
+  "raw_response_sha256": "666495aadf24dfce1bd7c3e4bc640298c546c7865e9fdbe9b678ed3fd7e31a9c",
+  "done_reason": "stop",
+  "output_truncated": false,
+  "status": "ok",
+  "ended_at_utc": "2026-11-24T22:46:19.231+00:00",
+  "wall_seconds": 16.947492
+}

@@ -1,0 +1,111 @@
+{
+  "item_id": "room-07-7",
+  "kind": "change",
+  "room": 7,
+  "views": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "model": {
+    "tag": "qwen3-vl:4b-instruct-q4_K_M",
+    "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+  },
+  "prompt": "You are comparing two sets of images of the same room. Images 1 through 7 are BEFORE views. Images 8 through 14 are AFTER views. Within each set, the camera view numbers, in order, are: 1, 2, 3, 4, 5, 6, 7. Compare the two sets using visible evidence only. Return one JSON object with exactly these keys: `change_type`, `object`, `location`, `evidence_views`, `other_changes`. `change_type` must be one of `ADDED`, `REMOVED`, `NO_CHANGE`, or `CANNOT_TELL`. If an object was added or removed, describe the specific object and where it is visible, using enough accurate detail to distinguish it from similar objects. For a removal, give its BEFORE location. For an addition, give its AFTER location. Use an empty string for object or location if there is no answerable changed object. `evidence_views` is a list of the camera view numbers that support the answer. `other_changes` is a list of other changes only if clearly visible. If the images are insufficient, choose `CANNOT_TELL` rather than guessing. Do not infer changes from object category alone.",
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "seed": 20261124
+  },
+  "think": false,
+  "truncate_requested": false,
+  "started_at_utc": "2026-11-24T23:21:44.396+00:00",
+  "ordered_images": [
+    {
+      "path": "room-07/before/view-01.png",
+      "sha256": "19e90f7cfde50285788322f82ddb29574ca01d6a6ae427a89e67f36e0984bd56",
+      "size_bytes": 760434
+    },
+    {
+      "path": "room-07/before/view-02.png",
+      "sha256": "61a9e8bda8967ae6426b7f4cd0eb83c44e1fae439e2c0d668481a3f3ae74a4fa",
+      "size_bytes": 722388
+    },
+    {
+      "path": "room-07/before/view-03.png",
+      "sha256": "564f64a2310e1d73b44a9c10181f5c6bf9f6869740d41b6659f822dc7cd48ab6",
+      "size_bytes": 709331
+    },
+    {
+      "path": "room-07/before/view-04.png",
+      "sha256": "e3a25befac9219a074859e7cccf0dfd5676d7eafb4272d9698f57effeb2474b3",
+      "size_bytes": 760121
+    },
+    {
+      "path": "room-07/before/view-05.png",
+      "sha256": "2a6ec42700c98cf3016d10cc794d21c7667f3c4668b4f6e637260a8cc17f8989",
+      "size_bytes": 770455
+    },
+    {
+      "path": "room-07/before/view-06.png",
+      "sha256": "e290bc5580abc71873809c8696531154ec3ae7f10748999abf76324bf42301d1",
+      "size_bytes": 709878
+    },
+    {
+      "path": "room-07/before/view-07.png",
+      "sha256": "db9c9c9055d1aa14a95c4cb3ddf0113adf2cbce49fae00474117df8cb2091e57",
+      "size_bytes": 760526
+    },
+    {
+      "path": "room-07/after/view-01.png",
+      "sha256": "b4be0522540850ed360488d22e93b25030b0e568d9bf04ae5169421c0ed66752",
+      "size_bytes": 760452
+    },
+    {
+      "path": "room-07/after/view-02.png",
+      "sha256": "8941d10c13e00493026586322662c47f34c5ad769bd0e27328c04a8cfa570977",
+      "size_bytes": 723772
+    },
+    {
+      "path": "room-07/after/view-03.png",
+      "sha256": "67bfe1d32bfac1557f13452b3df1ac6cf51733648026aaae82bace918d96537b",
+      "size_bytes": 717893
+    },
+    {
+      "path": "room-07/after/view-04.png",
+      "sha256": "6f406e1b5f806c37f1e2ebe455c5391da75b1be834140b68668534480020610a",
+      "size_bytes": 760256
+    },
+    {
+      "path": "room-07/after/view-05.png",
+      "sha256": "8e72b6811a9e59d7574f10cb6bfae7c3cb75d8246db65605e8d8709414a44447",
+      "size_bytes": 771837
+    },
+    {
+      "path": "room-07/after/view-06.png",
+      "sha256": "7ea017eb6053a9c7f2b8ece787a2895b727054a3237014e145dc60a29569e0c5",
+      "size_bytes": 719432
+    },
+    {
+      "path": "room-07/after/view-07.png",
+      "sha256": "c8ce186708542e2731ab37cabb9543bee11c73dda69b10240dd883154db9a6b3",
+      "size_bytes": 760401
+    }
+  ],
+  "request_sha256": "35e641058819e1b7c88a6e9ab339d8997e6d8773dba476bab8f054dc450b88ef",
+  "http_status": 200,
+  "raw_response_body": "{\"model\":\"qwen3-vl:4b-instruct-q4_K_M\",\"created_at\":\"2026-11-24T23:22:43.924497Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"change_type\\\": \\\"ADDED\\\",\\n  \\\"object\\\": \\\"cactus\\\",\\n  \\\"location\\\": \\\"on the desk, to the right of the lamp\\\",\\n  \\\"evidence_views\\\": [\\n    2,\\n    5,\\n    9,\\n    12\\n  ],\\n  \\\"other_changes\\\": [\\n    \\\"A pink cube is added to the floor in the AFTER views (images 9, 10, 12, 13)\\\"\\n  ]\\n}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":59460684667,\"load_duration\":3200641500,\"prompt_eval_count\":14627,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":53486992000,\"eval_count\":101,\"eval_duration\":2327509000}",
+  "raw_response_sha256": "8880ac68990cd2fa0ae240a7f5d2a05df6d492e906bc8ea35eee249ce044ea8f",
+  "done_reason": "stop",
+  "output_truncated": false,
+  "status": "ok",
+  "ended_at_utc": "2026-11-24T23:22:43.938+00:00",
+  "wall_seconds": 59.542424
+}

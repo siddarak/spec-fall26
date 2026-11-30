@@ -1,0 +1,111 @@
+{
+  "item_id": "room-02-7",
+  "kind": "change",
+  "room": 2,
+  "views": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "model": {
+    "tag": "qwen3.5:4b-q4_K_M",
+    "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04"
+  },
+  "prompt": "You are comparing two sets of images of the same room. Images 1 through 7 are BEFORE views. Images 8 through 14 are AFTER views. Within each set, the camera view numbers, in order, are: 1, 2, 3, 4, 5, 6, 7. Compare the two sets using visible evidence only. Return one JSON object with exactly these keys: `change_type`, `object`, `location`, `evidence_views`, `other_changes`. `change_type` must be one of `ADDED`, `REMOVED`, `NO_CHANGE`, or `CANNOT_TELL`. If an object was added or removed, describe the specific object and where it is visible, using enough accurate detail to distinguish it from similar objects. For a removal, give its BEFORE location. For an addition, give its AFTER location. Use an empty string for object or location if there is no answerable changed object. `evidence_views` is a list of the camera view numbers that support the answer. `other_changes` is a list of other changes only if clearly visible. If the images are insufficient, choose `CANNOT_TELL` rather than guessing. Do not infer changes from object category alone.",
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "seed": 20261124
+  },
+  "think": false,
+  "truncate_requested": false,
+  "started_at_utc": "2026-11-24T22:25:10.623+00:00",
+  "ordered_images": [
+    {
+      "path": "room-02/before/view-01.png",
+      "sha256": "dba034a6803d935c9c1c28b06529a1b4436dda44172e2fb059a6476fea078400",
+      "size_bytes": 749082
+    },
+    {
+      "path": "room-02/before/view-02.png",
+      "sha256": "59278538b67e8a9a7c383f03636b109ea61bd061a462eebb814d5c09a7ba9a8c",
+      "size_bytes": 777017
+    },
+    {
+      "path": "room-02/before/view-03.png",
+      "sha256": "5734c147e75a6e68c9ad0bc88f390d36e59bd57212590ebc5ba19e8909dba2e9",
+      "size_bytes": 749712
+    },
+    {
+      "path": "room-02/before/view-04.png",
+      "sha256": "239d1e3fe3c5fe3d81645e904a45ae7f8a063fa1c0c774aafb9edda96f2c3391",
+      "size_bytes": 779235
+    },
+    {
+      "path": "room-02/before/view-05.png",
+      "sha256": "3fe1849d7f0184330fdfb763599b12819592248e78aa7d8131c3b246f2ac802a",
+      "size_bytes": 748461
+    },
+    {
+      "path": "room-02/before/view-06.png",
+      "sha256": "1cef92ff75402a2243779fd95b3341020c7f8c2f9d27df34d63aa4567a0724ad",
+      "size_bytes": 773892
+    },
+    {
+      "path": "room-02/before/view-07.png",
+      "sha256": "f1445a160b5e19e52705bf20eecd80764ce715bfffd726204ffca3ffea9cc7a6",
+      "size_bytes": 754338
+    },
+    {
+      "path": "room-02/after/view-01.png",
+      "sha256": "4a613e9ea500d110e85cb49ce035ba170833f045743a6824ea1d2b438bc20c95",
+      "size_bytes": 748499
+    },
+    {
+      "path": "room-02/after/view-02.png",
+      "sha256": "12ffc416d14489e50a211b643c732057290e161e2e6c078a68bbb263a001c795",
+      "size_bytes": 776192
+    },
+    {
+      "path": "room-02/after/view-03.png",
+      "sha256": "0c59a33918999b9e47738fb57d0666100617868b3ee348802ce1c2e8af0628dd",
+      "size_bytes": 748780
+    },
+    {
+      "path": "room-02/after/view-04.png",
+      "sha256": "aa3cc4610a02bda7e2154016e894efcea04943d8ab2d117838a26cc532da59e0",
+      "size_bytes": 778163
+    },
+    {
+      "path": "room-02/after/view-05.png",
+      "sha256": "210a314a61bb6551534e18ed0a8b8f451b59986250e9ca93b4035a561e58ecad",
+      "size_bytes": 747519
+    },
+    {
+      "path": "room-02/after/view-06.png",
+      "sha256": "e753682d58343623b16487c4011de437790349f3175cb49b1d86a98e142a81e2",
+      "size_bytes": 772945
+    },
+    {
+      "path": "room-02/after/view-07.png",
+      "sha256": "fba9dd7dc23580ead0341cb55666826671830493457146f811c4cff421b21f2a",
+      "size_bytes": 753839
+    }
+  ],
+  "request_sha256": "96ee706ba07a4b0965ee420d1fb5c0f710d65e3d8e8ca7e763167f7e906f7270",
+  "http_status": 200,
+  "raw_response_body": "{\"model\":\"qwen3.5:4b-q4_K_M\",\"created_at\":\"2026-11-24T22:25:38.259917Z\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"change_type\\\": \\\"REMOVED\\\",\\n  \\\"object\\\": \\\"A large green spherical plant on a stand.\\\",\\n  \\\"location\\\": \\\"\\\",\\n  \\\"evidence_views\\\": [1, 3, 5, 7, 9, 11, 13],\\n  \\\"other_changes\\\": []\\n}\\n```\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":27567094833,\"load_duration\":2281239708,\"prompt_eval_count\":9045,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":23542720000,\"eval_count\":77,\"eval_duration\":1391217000}",
+  "raw_response_sha256": "dfc72a38393d9bf92f1c4c64d10824b8916e2baf63fc83b08815ee5c1ce3265b",
+  "done_reason": "stop",
+  "output_truncated": false,
+  "status": "ok",
+  "ended_at_utc": "2026-11-24T22:25:38.260+00:00",
+  "wall_seconds": 27.637083
+}

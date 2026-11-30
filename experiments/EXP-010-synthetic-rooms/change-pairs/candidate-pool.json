@@ -1,0 +1,57 @@
+{
+  "id": "exp010-change-pair-pool-v1",
+  "seed": 20261124,
+  "seed_formula": "random.Random('{seed}|exp010-change-pairs|room-{room:02d}|pool-{id}')",
+  "selection": "One joint draw per room, in this order, each choice uniform over a sorted list: pilot camera, removal object, move object, destination support. Move objects that differ from the removal object are used when any such plan exists. The draw is uniform over those sorted names, not hand-picked.",
+  "pair_types": ["no-change", "removed", "moved"],
+  "interventions_per_pair": 1,
+  "removable_tokens": [
+    "cup", "mug", "glass", "book", "plant", "lamp", "pen", "pillow", "cushion",
+    "bowl", "fruit", "remote", "magazine", "vase", "basket", "jar", "plate",
+    "clock", "slipper", "coaster", "photo", "comb", "tray"
+  ],
+  "token_aliases": {
+    "houseplant": "plant",
+    "teacup": "cup"
+  },
+  "label_substrings": [
+    "_title", "_mark", "_letter", "_code", "_face", "spine_letter", "_text", "_label"
+  ],
+  "shell_tokens": ["wall", "floor", "ceiling", "door", "window", "envelope"],
+  "destination_support_tokens": [
+    "table", "desk", "shelf", "bookshelf", "counter", "countertop",
+    "nightstand", "dresser", "console"
+  ],
+  "origin_surface_tokens": [
+    "table", "desk", "shelf", "bookshelf", "counter", "countertop",
+    "nightstand", "dresser", "console", "bed", "sofa", "blanket", "mattress"
+  ],
+  "not_a_book_tokens": ["bookshelf"],
+  "visibility": {
+    "min_short_edge_px": 36,
+    "min_unoccluded_fraction": 0.4,
+    "min_unoccluded_samples": 6,
+    "min_in_frame_samples": 6,
+    "frame_margin": 0.03,
+    "min_bbox_dim_m": 0.06,
+    "max_bbox_dim_m": 1.4,
+    "max_samples_per_mesh": 24,
+    "max_samples_total": 48
+  },
+  "move": {
+    "min_translation_m": 0.35,
+    "min_normal_z": 0.75,
+    "grid": 4,
+    "max_object_height_m": 0.85,
+    "translation_only": true,
+    "rotation_preserved": true,
+    "destination_rule": "Hard horizontal furniture tops only: tables, desks, shelves, counters, nightstands, dressers, and consoles. Beds, sofas, chairs, floors, appliances, and the original support group are not destinations. Nothing else is moved.",
+    "leaf_rule": "Skip a candidate when another mesh outside its part and marking set is resting on it."
+  },
+  "notes": [
+    "Tokens split on non-letters. The token bookshelf is a support and is not the token book. min_bbox_dim_m is the minimum longest side, so a thin book can pass; max_bbox_dim_m is the maximum longest side.",
+    "A name with both a removable token and a support token, such as desk_cup or shelf_book, is removable. A support surface is identified by its last non-generic token, so desk_chair is not a desk and desk_part is part of the desk.",
+    "Labels and printed marks travel with the object whose name prefixes them or whose bounds contain them. They are not separate candidates.",
+    "This pool is the eligibility rule. The seed chooses the room's objects. It is not a list of winners."
+  ]
+}

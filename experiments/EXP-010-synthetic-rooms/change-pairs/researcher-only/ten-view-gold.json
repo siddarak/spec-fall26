@@ -1,0 +1,3168 @@
+{
+  "status": "generation_unreviewed",
+  "seed": 20261124,
+  "selection": "Five seeded room IDs add a storage box or book to an eligible location; five remove one seeded eligible portable object. Exact choices are private.",
+  "generated_at": "2026-11-24T14:58:05",
+  "rooms": [
+    {
+      "room": 1,
+      "status": "generated_unreviewed",
+      "source_blend": "batch-a/review-v3/room-01-study.blend",
+      "source_sha256": "022f0d617335fbcedc3355512a17706583b7761087278bf001391f75c700f870",
+      "variant_blend": "variants/room-01-added.blend",
+      "variant_sha256": "0bc0dc1729cf3263a2011cb8bf0701d2b3dadb8455c8525637185f55817fcb5c",
+      "edit": {
+        "kind": "added",
+        "object": "pilot_added_storage_box",
+        "support": "floor",
+        "location_xyz_m": [
+          -1.6,
+          -0.4,
+          0.13
+        ],
+        "color_rgb": [
+          0.12,
+          0.37,
+          0.74
+        ],
+        "visible_views_after": 10
+      },
+      "cameras": [
+        {
+          "name": "pilot_camera_01",
+          "location_xyz_m": [
+            -2.28,
+            -2.28,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7140483,
+            0.5862494,
+            -0.2428324,
+            -0.2957685
+          ]
+        },
+        {
+          "name": "pilot_camera_02",
+          "location_xyz_m": [
+            2.28,
+            -2.28,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7140483,
+            0.5862494,
+            0.2428324,
+            0.2957685
+          ]
+        },
+        {
+          "name": "pilot_camera_03",
+          "location_xyz_m": [
+            2.28,
+            2.28,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.2957685,
+            0.2428325,
+            0.5862495,
+            0.7140483
+          ]
+        },
+        {
+          "name": "pilot_camera_04",
+          "location_xyz_m": [
+            -2.407279,
+            -2.152721,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7045786,
+            0.5786848,
+            -0.2606812,
+            -0.3173929
+          ]
+        },
+        {
+          "name": "pilot_camera_05",
+          "location_xyz_m": [
+            2.152721,
+            -2.407279,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.722643,
+            0.5935214,
+            0.2248625,
+            0.2737817
+          ]
+        },
+        {
+          "name": "pilot_camera_06",
+          "location_xyz_m": [
+            2.407279,
+            2.152721,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3173929,
+            0.2606812,
+            0.5786849,
+            0.7045785
+          ]
+        },
+        {
+          "name": "pilot_camera_07",
+          "location_xyz_m": [
+            -2.152721,
+            -2.407279,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.722643,
+            0.5935214,
+            -0.2248625,
+            -0.2737817
+          ]
+        },
+        {
+          "name": "pilot_camera_08",
+          "location_xyz_m": [
+            2.407279,
+            -2.152721,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7045786,
+            0.5786848,
+            0.2606812,
+            0.3173929
+          ]
+        },
+        {
+          "name": "pilot_camera_09",
+          "location_xyz_m": [
+            2.152721,
+            2.407279,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.2737817,
+            0.2248625,
+            0.5935214,
+            0.7226429
+          ]
+        },
+        {
+          "name": "pilot_camera_10",
+          "location_xyz_m": [
+            -2.534558,
+            -2.025442,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.694331,
+            0.5708831,
+            -0.2782839,
+            -0.33846
+          ]
+        }
+      ],
+      "before": [
+        {
+          "path": "ten-view-pilot/room-01/before/view-01.png",
+          "sha256": "d1b0204cb6ffa004243a4c7938426657d67263c7363ed30cb2ba44de513b2cb9",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-01/before/view-02.png",
+          "sha256": "027b02025a391e57fa2479362902daf255cf721ec5ac5880dede0276a49a2ccd",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-01/before/view-03.png",
+          "sha256": "2a391816d73740118765b60b14bac46b47e15e26463505a01441833bfe358d3e",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-01/before/view-04.png",
+          "sha256": "dbc436d626dd3ecefc71d858a793d73455f7ea39eb467966f0cb891ba8868868",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-01/before/view-05.png",
+          "sha256": "8ef0414afe4411e326a41226483a16f0664d9888370bd58e90cf8f25b4cb8612",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-01/before/view-06.png",
+          "sha256": "e45d072bebde2beb6bf44ae18a35bfee718ee33ff5583d6d0b5368eaff1f702d",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-01/before/view-07.png",
+          "sha256": "2d3d3d726d523e998c37f812c1301b0a84ba2a25cc4d704fce8e3463d91b751d",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-01/before/view-08.png",
+          "sha256": "564720a2b1f09dd89bef07de410ceed7f3d421afbb6158703854ed65025eab94",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-01/before/view-09.png",
+          "sha256": "ffd7b3afeaabd8f05aefad164cef9efd4d26f9352a2ccd28a777d4e75773999b",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-01/before/view-10.png",
+          "sha256": "df59ffc4b86985db4e6bb5d48f992d5150d66867ca7b8a63e7b3be5e49f7219a",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "after": [
+        {
+          "path": "ten-view-pilot/room-01/after/view-01.png",
+          "sha256": "7aa5c0afa6608a4093c936ec49aae3f9da0a12eff8ace0e749e12e628909076e",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-01/after/view-02.png",
+          "sha256": "318b02129522fed46f86d935b5a189926adb1917c1310af168310fafded0ba0b",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-01/after/view-03.png",
+          "sha256": "7b6cdd6f9e325b8f03c3d3c691fc9512f51589a831728afb1108c1337b537a01",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-01/after/view-04.png",
+          "sha256": "06984359e3db2dc670d25a5f9a376447b80c0b9431ab8e34e3d8a0cada602d5c",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-01/after/view-05.png",
+          "sha256": "34dbcb3c2e4755877fc41beb7f35d716e618b47a69c7a6eb277ef6039a1370b6",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-01/after/view-06.png",
+          "sha256": "8128b83c88e86c91a5a4a3deb7e7d082ceddae09d513eca7d924c0c35be5f167",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-01/after/view-07.png",
+          "sha256": "3cf02bd7a93c85e777f7db0ec2d19878e0762aadd874732895db64a80373186a",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-01/after/view-08.png",
+          "sha256": "1b93caeebc556aebeec66f977308f540bd2703334115f8ad896c034f929da2f7",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-01/after/view-09.png",
+          "sha256": "61ec1e0872bd49dd2067846c75be231ed8c6b7c23b56e6a783c99bc5ed4425c1",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-01/after/view-10.png",
+          "sha256": "af70848c0129e2038b1e0734163a6c113dac5c3036e71cc9f8f3dfa30d002fda",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "different_pairs": 10,
+      "render_settings": {
+        "engine": "BLENDER_EEVEE",
+        "resolution_x": 800,
+        "resolution_y": 800,
+        "resolution_percentage": 100,
+        "pixel_aspect_x": 1.0,
+        "pixel_aspect_y": 1.0,
+        "film_transparent": false,
+        "use_compositing": true,
+        "use_sequencer": true,
+        "filter_size": 1.5,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "compression": 15,
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0,
+        "display_device": "sRGB",
+        "eevee_render_samples": 64
+      }
+    },
+    {
+      "room": 2,
+      "status": "generated_unreviewed",
+      "source_blend": "batch-a/review-v3/room-02-living.blend",
+      "source_sha256": "46978a619c25bae4a362d7e2a67658cb994e537ea81b1a665dde5efd3a00bad2",
+      "variant_blend": "variants/room-02-removed.blend",
+      "variant_sha256": "bd146d774eb08cf0924d778844ce0ef4a363a50e81a2ccf5cc6827ca757b60bf",
+      "edit": {
+        "kind": "removed",
+        "object": "cream_cup_plain",
+        "members": [
+          "cream_cup_plain",
+          "cream_cup_plain_body",
+          "cream_cup_plain_handle",
+          "cream_cup_plain_open_top"
+        ],
+        "origin": {
+          "support": "coffee_table",
+          "support_point_xyz_m": [
+            0.4075,
+            -0.06,
+            0.46
+          ],
+          "note": null
+        },
+        "eligible_count": 3,
+        "visible_views_before": 10,
+        "excluded_candidates": []
+      },
+      "cameras": [
+        {
+          "name": "pilot_camera_01",
+          "location_xyz_m": [
+            -2.28,
+            -2.28,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7140483,
+            0.5862494,
+            -0.2428324,
+            -0.2957685
+          ]
+        },
+        {
+          "name": "pilot_camera_02",
+          "location_xyz_m": [
+            2.28,
+            2.28,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.2957685,
+            0.2428325,
+            0.5862495,
+            0.7140483
+          ]
+        },
+        {
+          "name": "pilot_camera_03",
+          "location_xyz_m": [
+            -2.407279,
+            -2.152721,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7045786,
+            0.5786848,
+            -0.2606812,
+            -0.3173929
+          ]
+        },
+        {
+          "name": "pilot_camera_04",
+          "location_xyz_m": [
+            2.407279,
+            2.152721,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3173929,
+            0.2606812,
+            0.5786849,
+            0.7045785
+          ]
+        },
+        {
+          "name": "pilot_camera_05",
+          "location_xyz_m": [
+            -2.152721,
+            -2.407279,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.722643,
+            0.5935214,
+            -0.2248625,
+            -0.2737817
+          ]
+        },
+        {
+          "name": "pilot_camera_06",
+          "location_xyz_m": [
+            2.152721,
+            2.407279,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.2737817,
+            0.2248625,
+            0.5935214,
+            0.7226429
+          ]
+        },
+        {
+          "name": "pilot_camera_07",
+          "location_xyz_m": [
+            -2.534558,
+            -2.025442,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.694331,
+            0.5708831,
+            -0.2782839,
+            -0.33846
+          ]
+        },
+        {
+          "name": "pilot_camera_08",
+          "location_xyz_m": [
+            2.534558,
+            2.025442,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.33846,
+            0.2782838,
+            0.5708831,
+            0.6943308
+          ]
+        },
+        {
+          "name": "pilot_camera_09",
+          "location_xyz_m": [
+            -2.025442,
+            -2.534558,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7302935,
+            0.6004517,
+            -0.2068989,
+            -0.2516388
+          ]
+        },
+        {
+          "name": "pilot_camera_10",
+          "location_xyz_m": [
+            2.025442,
+            2.534558,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.2516387,
+            0.2068989,
+            0.6004518,
+            0.7302935
+          ]
+        }
+      ],
+      "before": [
+        {
+          "path": "ten-view-pilot/room-02/before/view-01.png",
+          "sha256": "dba034a6803d935c9c1c28b06529a1b4436dda44172e2fb059a6476fea078400",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-02/before/view-02.png",
+          "sha256": "59278538b67e8a9a7c383f03636b109ea61bd061a462eebb814d5c09a7ba9a8c",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-02/before/view-03.png",
+          "sha256": "5734c147e75a6e68c9ad0bc88f390d36e59bd57212590ebc5ba19e8909dba2e9",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-02/before/view-04.png",
+          "sha256": "239d1e3fe3c5fe3d81645e904a45ae7f8a063fa1c0c774aafb9edda96f2c3391",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-02/before/view-05.png",
+          "sha256": "3fe1849d7f0184330fdfb763599b12819592248e78aa7d8131c3b246f2ac802a",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-02/before/view-06.png",
+          "sha256": "1cef92ff75402a2243779fd95b3341020c7f8c2f9d27df34d63aa4567a0724ad",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-02/before/view-07.png",
+          "sha256": "f1445a160b5e19e52705bf20eecd80764ce715bfffd726204ffca3ffea9cc7a6",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-02/before/view-08.png",
+          "sha256": "4f8768b0f3f903f9a721641ee7bb566396e7d187a96a2aac1bf0cc4602dd89e2",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-02/before/view-09.png",
+          "sha256": "90e114e9954fc2425c38aab8fa62f594321fc5282f7b6730945311fd6d621ab0",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-02/before/view-10.png",
+          "sha256": "077a1a72655a4ea2f173134416ffcb1caaf97de8a3bc0308ce0364ad9539d389",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "after": [
+        {
+          "path": "ten-view-pilot/room-02/after/view-01.png",
+          "sha256": "4a613e9ea500d110e85cb49ce035ba170833f045743a6824ea1d2b438bc20c95",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-02/after/view-02.png",
+          "sha256": "12ffc416d14489e50a211b643c732057290e161e2e6c078a68bbb263a001c795",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-02/after/view-03.png",
+          "sha256": "0c59a33918999b9e47738fb57d0666100617868b3ee348802ce1c2e8af0628dd",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-02/after/view-04.png",
+          "sha256": "aa3cc4610a02bda7e2154016e894efcea04943d8ab2d117838a26cc532da59e0",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-02/after/view-05.png",
+          "sha256": "210a314a61bb6551534e18ed0a8b8f451b59986250e9ca93b4035a561e58ecad",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-02/after/view-06.png",
+          "sha256": "e753682d58343623b16487c4011de437790349f3175cb49b1d86a98e142a81e2",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-02/after/view-07.png",
+          "sha256": "fba9dd7dc23580ead0341cb55666826671830493457146f811c4cff421b21f2a",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-02/after/view-08.png",
+          "sha256": "95c4d0ac631729ce5430acb0113f953ca0d57cd76f9c3fb195f9d09ed921e6ac",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-02/after/view-09.png",
+          "sha256": "5b0610b43cafd11589fbeb372097539555957aa3fc334f3b1652791b95394d7a",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-02/after/view-10.png",
+          "sha256": "dd5bfbc64d2fd5205c320606f9ef886165271dcf4ea75d783ca9d60bd34c6053",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "different_pairs": 10,
+      "render_settings": {
+        "engine": "BLENDER_EEVEE",
+        "resolution_x": 800,
+        "resolution_y": 800,
+        "resolution_percentage": 100,
+        "pixel_aspect_x": 1.0,
+        "pixel_aspect_y": 1.0,
+        "film_transparent": false,
+        "use_compositing": true,
+        "use_sequencer": true,
+        "filter_size": 1.5,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "compression": 15,
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0,
+        "display_device": "sRGB",
+        "eevee_render_samples": 64
+      }
+    },
+    {
+      "room": 3,
+      "status": "generated_unreviewed",
+      "source_blend": "batch-a/review-v3/room-03-bedroom.blend",
+      "source_sha256": "ed90e8c0831c400be689d993b748409e10f82d7c043f14cbb7b717f5dce597ad",
+      "variant_blend": "variants/room-03-added.blend",
+      "variant_sha256": "cb97e7e10ae79c326af2ac242f2f8d34a0770ab404d307c4c437bdbc3d60ec4b",
+      "edit": {
+        "kind": "added",
+        "object": "pilot_added_storage_box",
+        "support": "floor",
+        "location_xyz_m": [
+          1.6,
+          1.0,
+          0.13
+        ],
+        "color_rgb": [
+          0.72,
+          0.18,
+          0.14
+        ],
+        "visible_views_after": 3
+      },
+      "cameras": [
+        {
+          "name": "pilot_camera_01",
+          "location_xyz_m": [
+            -2.28,
+            2.28,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.2957685,
+            0.2428325,
+            -0.5862495,
+            -0.7140483
+          ]
+        },
+        {
+          "name": "pilot_camera_02",
+          "location_xyz_m": [
+            2.28,
+            -2.28,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7140483,
+            0.5862494,
+            0.2428324,
+            0.2957685
+          ]
+        },
+        {
+          "name": "pilot_camera_03",
+          "location_xyz_m": [
+            -2.28,
+            -2.28,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7140483,
+            0.5862494,
+            -0.2428324,
+            -0.2957685
+          ]
+        },
+        {
+          "name": "pilot_camera_04",
+          "location_xyz_m": [
+            -2.152721,
+            2.407279,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.2737817,
+            0.2248625,
+            -0.5935214,
+            -0.7226429
+          ]
+        },
+        {
+          "name": "pilot_camera_05",
+          "location_xyz_m": [
+            2.152721,
+            -2.407279,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.722643,
+            0.5935214,
+            0.2248625,
+            0.2737817
+          ]
+        },
+        {
+          "name": "pilot_camera_06",
+          "location_xyz_m": [
+            -2.407279,
+            -2.152721,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7045786,
+            0.5786848,
+            -0.2606812,
+            -0.3173929
+          ]
+        },
+        {
+          "name": "pilot_camera_07",
+          "location_xyz_m": [
+            -2.407279,
+            2.152721,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3173929,
+            0.2606812,
+            -0.5786849,
+            -0.7045785
+          ]
+        },
+        {
+          "name": "pilot_camera_08",
+          "location_xyz_m": [
+            2.407279,
+            -2.152721,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7045786,
+            0.5786848,
+            0.2606812,
+            0.3173929
+          ]
+        },
+        {
+          "name": "pilot_camera_09",
+          "location_xyz_m": [
+            -2.152721,
+            -2.407279,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.722643,
+            0.5935214,
+            -0.2248625,
+            -0.2737817
+          ]
+        },
+        {
+          "name": "pilot_camera_10",
+          "location_xyz_m": [
+            -2.025442,
+            2.534558,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.2516387,
+            0.2068989,
+            -0.6004518,
+            -0.7302935
+          ]
+        }
+      ],
+      "before": [
+        {
+          "path": "ten-view-pilot/room-03/before/view-01.png",
+          "sha256": "afea3d24ab9e548264f4820db5fabab03d5bc3764f9053cf13b0a1039b3536cc",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-03/before/view-02.png",
+          "sha256": "4c2e35be71cd4020c94e7ae20f6a0dc179d62d5ee3ab732dfc6369cdbd442e72",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-03/before/view-03.png",
+          "sha256": "afaf0239a234d7876c6f2e25eedb99a490b3e70d8750f3946b177d2cbf7b0698",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-03/before/view-04.png",
+          "sha256": "fbc42590790c15672687ea29d282aa5ebd820cdf16a66cc331245460c4ea8955",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-03/before/view-05.png",
+          "sha256": "4075c2a415fa90f7f92e68a93b3317bd1dc85aa733607892647a3b03b2e9f266",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-03/before/view-06.png",
+          "sha256": "77aac551d354b0b390dc64dc7955326a36feb1c5c23b921fbdab5e8cacb0dfaf",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-03/before/view-07.png",
+          "sha256": "cc3fc122e8413fd5e452c46354e018ae9d18378545bb7a4d8bc7ccfb22254346",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-03/before/view-08.png",
+          "sha256": "6e9f5017fdd23ead7e1a50ab157b6509d1dcd35eb47f3ebee4a8edde279b23d0",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-03/before/view-09.png",
+          "sha256": "1719cb37088b801d81ce3b966c30aada38341d21b63e2503d70452189bc7c599",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-03/before/view-10.png",
+          "sha256": "4475a3477b10979410c27feec0445d9ac828ebb40e8882918039115f921b5be2",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "after": [
+        {
+          "path": "ten-view-pilot/room-03/after/view-01.png",
+          "sha256": "987b003ec82ca4bd0ff305332f19eba71fbdf878501bed9d72dee3dc5d69b6a5",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-03/after/view-02.png",
+          "sha256": "8e15173f2815541084ca52a8bb2771336486ab19b098dd01c90ce0ccfa885b42",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-03/after/view-03.png",
+          "sha256": "ec9ddaea8e3b978ce6adb711eecaee68659b5710d6dceace8bd1ebc87a1800f6",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-03/after/view-04.png",
+          "sha256": "478ff1bc7b76a6c8862eb535861987e58bcb4bb4b1ba22dad809fdb9e80f58b4",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-03/after/view-05.png",
+          "sha256": "838a80f05f9df9a73ef30f30c0eeb8e2c56ba59cd6d6dad87484fb713f3f0cde",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-03/after/view-06.png",
+          "sha256": "d3593606a3689c415e6fb2a87126674b26162c90a25043b00f774215efaa22fa",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-03/after/view-07.png",
+          "sha256": "975cabbd055bdff9994fe4e09e020b173dd092484d72e21a739d42edc7e3a157",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-03/after/view-08.png",
+          "sha256": "30ae1cfa1bb0556e7d7a0dba8f93d8130f3f959a9c595047df3eb8bff9144c92",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-03/after/view-09.png",
+          "sha256": "81843a602e3cc575de65b66534d75f058d66a5f8b152050a0d59e206840aafa3",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-03/after/view-10.png",
+          "sha256": "e9286648bd59e2bc6b45eb44a889001cf9b969a72d2bc9fc603744b46ce49f38",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "different_pairs": 10,
+      "render_settings": {
+        "engine": "BLENDER_EEVEE",
+        "resolution_x": 800,
+        "resolution_y": 800,
+        "resolution_percentage": 100,
+        "pixel_aspect_x": 1.0,
+        "pixel_aspect_y": 1.0,
+        "film_transparent": false,
+        "use_compositing": true,
+        "use_sequencer": true,
+        "filter_size": 1.5,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "compression": 15,
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0,
+        "display_device": "sRGB",
+        "eevee_render_samples": 64
+      }
+    },
+    {
+      "room": 4,
+      "status": "generated_unreviewed",
+      "source_blend": "batch-a/review-v5/room-04-kitchen.blend",
+      "source_sha256": "f009054585c7c3ddd5825e0fd7e44c52bf204d20f59e1dd7b341a9517da96370",
+      "variant_blend": "variants/room-04-removed.blend",
+      "variant_sha256": "84d1f9c1b18437f989bc3714b278b6daeb47efc8135d308b09aecde1a6c74942",
+      "edit": {
+        "kind": "removed",
+        "object": "fruit_bowl",
+        "members": [
+          "fruit_bowl",
+          "fruit_bowl_rim",
+          "fruit_piece_01",
+          "fruit_piece_02",
+          "fruit_piece_03"
+        ],
+        "origin": {
+          "support": "dining_table",
+          "support_point_xyz_m": [
+            0.4,
+            -0.85,
+            0.8
+          ],
+          "note": null
+        },
+        "eligible_count": 1,
+        "visible_views_before": 10,
+        "excluded_candidates": []
+      },
+      "cameras": [
+        {
+          "name": "pilot_camera_01",
+          "location_xyz_m": [
+            -2.28,
+            -2.28,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7140483,
+            0.5862494,
+            -0.2428324,
+            -0.2957685
+          ]
+        },
+        {
+          "name": "pilot_camera_02",
+          "location_xyz_m": [
+            -2.28,
+            2.28,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.2957685,
+            0.2428325,
+            -0.5862495,
+            -0.7140483
+          ]
+        },
+        {
+          "name": "pilot_camera_03",
+          "location_xyz_m": [
+            -2.407279,
+            -2.152721,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7045786,
+            0.5786848,
+            -0.2606812,
+            -0.3173929
+          ]
+        },
+        {
+          "name": "pilot_camera_04",
+          "location_xyz_m": [
+            -2.152721,
+            2.407279,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.2737817,
+            0.2248625,
+            -0.5935214,
+            -0.7226429
+          ]
+        },
+        {
+          "name": "pilot_camera_05",
+          "location_xyz_m": [
+            -2.152721,
+            -2.407279,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.722643,
+            0.5935214,
+            -0.2248625,
+            -0.2737817
+          ]
+        },
+        {
+          "name": "pilot_camera_06",
+          "location_xyz_m": [
+            -2.407279,
+            2.152721,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3173929,
+            0.2606812,
+            -0.5786849,
+            -0.7045785
+          ]
+        },
+        {
+          "name": "pilot_camera_07",
+          "location_xyz_m": [
+            -2.534558,
+            -2.025442,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.694331,
+            0.5708831,
+            -0.2782839,
+            -0.33846
+          ]
+        },
+        {
+          "name": "pilot_camera_08",
+          "location_xyz_m": [
+            -2.025442,
+            2.534558,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.2516387,
+            0.2068989,
+            -0.6004518,
+            -0.7302935
+          ]
+        },
+        {
+          "name": "pilot_camera_09",
+          "location_xyz_m": [
+            -2.025442,
+            -2.534558,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7302935,
+            0.6004517,
+            -0.2068989,
+            -0.2516388
+          ]
+        },
+        {
+          "name": "pilot_camera_10",
+          "location_xyz_m": [
+            -2.534558,
+            2.025442,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.33846,
+            0.2782838,
+            -0.5708831,
+            -0.6943308
+          ]
+        }
+      ],
+      "before": [
+        {
+          "path": "ten-view-pilot/room-04/before/view-01.png",
+          "sha256": "719a1f678f5818590183c4abf72da4050f0790871b438132873db95047eeaa6d",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-04/before/view-02.png",
+          "sha256": "7cea23afe694f1e21c5a0768c5e7da685a557ced6b4a5da3522e3bd34d5c1307",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-04/before/view-03.png",
+          "sha256": "35570ff5d7371553a803be9c8ec4dc3a617400a2618e95fe6cf7e5b7eed38d7e",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-04/before/view-04.png",
+          "sha256": "18b6fb65a983fdade7bdbe96d2833063082cdd0e1f69de1808706b3b8f91b0c6",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-04/before/view-05.png",
+          "sha256": "3ffef7b05d128ba9b585c05cd81b2a1b0a4218f689efa115d9b94d35833ad242",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-04/before/view-06.png",
+          "sha256": "d975e64026b5ba24132ed5ba6df898f0db32c9c649415013877fe66a89915165",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-04/before/view-07.png",
+          "sha256": "f3e7002549fcd8cf321e6b2f0e012427adf47eb36e0f83dc799ea2126d42cf43",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-04/before/view-08.png",
+          "sha256": "94e936a62ea38caca2451f73d6831c4c50f728ffa80be6daafd89b9c4b664d94",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-04/before/view-09.png",
+          "sha256": "afcfa87ca4a26a392eaff008d273d189767d31b35d98e72ea15914fc3f66f068",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-04/before/view-10.png",
+          "sha256": "0fb1088c33eb3a4ffec518778e4820339122f52499fc3dd2d606642700652a10",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "after": [
+        {
+          "path": "ten-view-pilot/room-04/after/view-01.png",
+          "sha256": "41022427c8516e2fc3f3e4b584ccabfa828f4e8c1fa33799a3feb430f11e2335",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-04/after/view-02.png",
+          "sha256": "703af8f943f1a7be38ba184364e071b4c6636810f792046b7ca9a187cd6385fa",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-04/after/view-03.png",
+          "sha256": "1e33bb9526a89fef59e3a3b5740f9dc662f3896ce9dd52b43e794b4b5551d0c1",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-04/after/view-04.png",
+          "sha256": "ae0e212dba89acbbe0c97b475abfdd87a3fca846be0f16e1fc1f4efa7b0523c3",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-04/after/view-05.png",
+          "sha256": "965d8bade0a8bd742a8f76564534e4c633c88f84ba3edfd326a7d7d3fe72bba8",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-04/after/view-06.png",
+          "sha256": "e3dd1909b13cfefba8d50ec8681267b64aca576a682ce5f3de38243fdc814ef3",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-04/after/view-07.png",
+          "sha256": "ef7adaf5a713d74aea88a217df1207d09d011bd24f8978d19aacd7a034b75f0b",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-04/after/view-08.png",
+          "sha256": "ac94374cc50e56678156552949e10d75e456a70c3a967d436fd6784fa8f2a5dd",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-04/after/view-09.png",
+          "sha256": "f3fac05c11a5770ea070d75faa7facfb37d91c0c7e7effc887921c0dbf9012fa",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-04/after/view-10.png",
+          "sha256": "ff8cf1ad52a6f913d1ae2450076baf8a2549b63d79cf6cff93204c699e213b65",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "different_pairs": 10,
+      "render_settings": {
+        "engine": "BLENDER_EEVEE",
+        "resolution_x": 800,
+        "resolution_y": 800,
+        "resolution_percentage": 100,
+        "pixel_aspect_x": 1.0,
+        "pixel_aspect_y": 1.0,
+        "film_transparent": false,
+        "use_compositing": true,
+        "use_sequencer": true,
+        "filter_size": 1.5,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "compression": 15,
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0,
+        "display_device": "sRGB",
+        "eevee_render_samples": 64
+      }
+    },
+    {
+      "room": 5,
+      "status": "generated_unreviewed",
+      "source_blend": "batch-b/review-v5/room05_kitchen.blend",
+      "source_sha256": "3127c534e81b5a387c6c7ff770b90e88c35182307a50b31c07bce0b313466a67",
+      "variant_blend": "variants/room-05-added.blend",
+      "variant_sha256": "be7467342c185dc02f7a30767ae94b3059cdb85316ca3a4d074b93e4dcfb8e80",
+      "edit": {
+        "kind": "added",
+        "object": "pilot_added_book",
+        "support": "dining_table",
+        "location_xyz_m": [
+          0.25,
+          -0.28,
+          0.86
+        ],
+        "color_rgb": [
+          0.72,
+          0.18,
+          0.14
+        ],
+        "visible_views_after": 10
+      },
+      "cameras": [
+        {
+          "name": "pilot_camera_01",
+          "location_xyz_m": [
+            2.28,
+            1.78,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3419489,
+            0.2745599,
+            0.5626721,
+            0.7007767
+          ]
+        },
+        {
+          "name": "pilot_camera_02",
+          "location_xyz_m": [
+            -2.28,
+            -1.78,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7007767,
+            0.5626722,
+            -0.2745598,
+            -0.3419489
+          ]
+        },
+        {
+          "name": "pilot_camera_03",
+          "location_xyz_m": [
+            2.390768,
+            1.638118,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3632313,
+            0.2917667,
+            0.5541201,
+            0.689845
+          ]
+        },
+        {
+          "name": "pilot_camera_04",
+          "location_xyz_m": [
+            -2.390768,
+            -1.638118,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.689845,
+            0.5541202,
+            -0.2917667,
+            -0.3632313
+          ]
+        },
+        {
+          "name": "pilot_camera_05",
+          "location_xyz_m": [
+            2.169232,
+            1.921882,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3202355,
+            0.2572302,
+            0.5709724,
+            0.710825
+          ]
+        },
+        {
+          "name": "pilot_camera_06",
+          "location_xyz_m": [
+            -2.169232,
+            -1.921882,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7108251,
+            0.5709725,
+            -0.2572302,
+            -0.3202355
+          ]
+        },
+        {
+          "name": "pilot_camera_07",
+          "location_xyz_m": [
+            2.501535,
+            1.496236,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3838887,
+            0.3087322,
+            0.5453778,
+            0.6781424
+          ]
+        },
+        {
+          "name": "pilot_camera_08",
+          "location_xyz_m": [
+            -2.501535,
+            -1.496236,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.6781423,
+            0.5453777,
+            -0.3087322,
+            -0.3838887
+          ]
+        },
+        {
+          "name": "pilot_camera_09",
+          "location_xyz_m": [
+            2.058465,
+            2.063764,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.2982991,
+            0.239899,
+            0.5789653,
+            0.7199064
+          ]
+        },
+        {
+          "name": "pilot_camera_10",
+          "location_xyz_m": [
+            -2.058465,
+            -2.063764,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7199064,
+            0.5789654,
+            -0.239899,
+            -0.298299
+          ]
+        }
+      ],
+      "before": [
+        {
+          "path": "ten-view-pilot/room-05/before/view-01.png",
+          "sha256": "cc423a8927f0e428e4eddabf165010d48539a45b22af82435f56eb19f1cb5a21",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-05/before/view-02.png",
+          "sha256": "a24f1a99c4ff74397b5ed26d22b79582ab36a6eb433e97ab1fdbb7e00978db58",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-05/before/view-03.png",
+          "sha256": "e976a2b85e00d214044e8f1a45d806db5d3168542c37becaa1010f926e312371",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-05/before/view-04.png",
+          "sha256": "b94a0a18b3e001957af0999a4d1663dff5eae6969a6bfbb5418fde42407d2ebd",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-05/before/view-05.png",
+          "sha256": "a0519c3ff362eacc39bf0bf960a953a719dfe61561001969c2ed71e52c329734",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-05/before/view-06.png",
+          "sha256": "7e6d736f7faac2a940b660a54f58569f5323e8d21b2daea5c1e5e0e28f90b9f6",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-05/before/view-07.png",
+          "sha256": "f26514a70bc2802789fb7bc4e234c8bc9bb66023517aa1b7781e9eba4787f8fd",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-05/before/view-08.png",
+          "sha256": "4ee2779d7e3f0abf4f3d0ee011ba2108829c36f895ed2330e92c2f9520978ee9",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-05/before/view-09.png",
+          "sha256": "fe5a4268148a9b0ddc828296f50f031f8e785ee4fa0b8f582cc8e8fa3f6644dd",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-05/before/view-10.png",
+          "sha256": "a558e6e8fd06d2e1fddaf8069117e3533b261d53bc1d2e79fb8e3782cbe578cf",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "after": [
+        {
+          "path": "ten-view-pilot/room-05/after/view-01.png",
+          "sha256": "5c846e51df147740f1c6a7dff3ce9296473835f6f9492c6f0b9850441bc2ab8e",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-05/after/view-02.png",
+          "sha256": "d82d86e21cb22643bf26d244ba720efdfa7a0b3da4795b71c0c5034014ad23cb",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-05/after/view-03.png",
+          "sha256": "2253ad9908baa60c880b88707de7212b48706c2ac3649ce39a0fa7a67a568b0d",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-05/after/view-04.png",
+          "sha256": "b527f23cb8b726eb276eb41f1d764baa6085a3f6cdcc54285c32208c2a13e544",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-05/after/view-05.png",
+          "sha256": "8e722b90ff29805aaa272884b9324f94f03dcc65b7411df3e13052cc3655c81a",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-05/after/view-06.png",
+          "sha256": "287db134a51e863967dff620b3ed9c5ea533ba03342562f7f0227d3afa063883",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-05/after/view-07.png",
+          "sha256": "d707c8216f899b96f3a5dfb66eb4854220dfa0fe970ce3779b0425aa12fdb77d",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-05/after/view-08.png",
+          "sha256": "9508ec20f52e20ed3ff5b5f001b60b2ed276088047b4686c09785db0b99fd250",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-05/after/view-09.png",
+          "sha256": "034bdd7bd10503da7f5958ca76bd953eec0f0fc43f38c37684002d18dacd5005",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-05/after/view-10.png",
+          "sha256": "ffa88bbc6eecee81251e75b41266b9cf310ab3a795a8373861bc53338503c5e3",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "different_pairs": 10,
+      "render_settings": {
+        "engine": "BLENDER_EEVEE",
+        "resolution_x": 800,
+        "resolution_y": 800,
+        "resolution_percentage": 100,
+        "pixel_aspect_x": 1.0,
+        "pixel_aspect_y": 1.0,
+        "film_transparent": false,
+        "use_compositing": true,
+        "use_sequencer": true,
+        "filter_size": 1.5,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "compression": 15,
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0,
+        "display_device": "sRGB",
+        "eevee_render_samples": 64
+      }
+    },
+    {
+      "room": 6,
+      "status": "generated_unreviewed",
+      "source_blend": "batch-b/review-v6/room06_living.blend",
+      "source_sha256": "a397034b73bfe4e24fd3e6e2b1c3eb1f46f3fd86be9753291ab6ad586922bf67",
+      "variant_blend": "variants/room-06-removed.blend",
+      "variant_sha256": "b26d51029c920ae8c062fc36c068d0a48bc5e927b45f277b52d94cc26a572a13",
+      "edit": {
+        "kind": "removed",
+        "object": "shelf_book_09_I",
+        "members": [
+          "shelf_book_09_I",
+          "shelf_book_09_I_spine_letter"
+        ],
+        "origin": {
+          "support": "bookshelf",
+          "support_point_xyz_m": [
+            -2.64,
+            1.443,
+            1.765
+          ],
+          "note": null
+        },
+        "eligible_count": 15,
+        "visible_views_before": 3,
+        "excluded_candidates": []
+      },
+      "cameras": [
+        {
+          "name": "pilot_camera_01",
+          "location_xyz_m": [
+            -2.28,
+            -1.78,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7007767,
+            0.5626722,
+            -0.2745598,
+            -0.3419489
+          ]
+        },
+        {
+          "name": "pilot_camera_02",
+          "location_xyz_m": [
+            2.28,
+            1.78,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3419489,
+            0.2745599,
+            0.5626721,
+            0.7007767
+          ]
+        },
+        {
+          "name": "pilot_camera_03",
+          "location_xyz_m": [
+            0.5,
+            -0.2,
+            1.6
+          ],
+          "rotation_quaternion": [
+            0.6606613,
+            0.5633585,
+            0.3219192,
+            0.3775208
+          ]
+        },
+        {
+          "name": "pilot_camera_04",
+          "location_xyz_m": [
+            -2.390768,
+            -1.638118,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.689845,
+            0.5541202,
+            -0.2917667,
+            -0.3632313
+          ]
+        },
+        {
+          "name": "pilot_camera_05",
+          "location_xyz_m": [
+            2.390768,
+            1.638118,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3632313,
+            0.2917667,
+            0.5541201,
+            0.689845
+          ]
+        },
+        {
+          "name": "pilot_camera_06",
+          "location_xyz_m": [
+            0.43315,
+            -0.367126,
+            1.6
+          ],
+          "rotation_quaternion": [
+            0.6711029,
+            0.5732458,
+            0.3053384,
+            0.3574617
+          ]
+        },
+        {
+          "name": "pilot_camera_07",
+          "location_xyz_m": [
+            -2.169232,
+            -1.921882,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7108251,
+            0.5709725,
+            -0.2572302,
+            -0.3202355
+          ]
+        },
+        {
+          "name": "pilot_camera_08",
+          "location_xyz_m": [
+            2.169232,
+            1.921882,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3202355,
+            0.2572302,
+            0.5709724,
+            0.710825
+          ]
+        },
+        {
+          "name": "pilot_camera_09",
+          "location_xyz_m": [
+            0.56685,
+            -0.032874,
+            1.6
+          ],
+          "rotation_quaternion": [
+            0.6492524,
+            0.5529799,
+            0.3385932,
+            0.3975414
+          ]
+        },
+        {
+          "name": "pilot_camera_10",
+          "location_xyz_m": [
+            -2.501535,
+            -1.496236,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.6781423,
+            0.5453777,
+            -0.3087322,
+            -0.3838887
+          ]
+        }
+      ],
+      "before": [
+        {
+          "path": "ten-view-pilot/room-06/before/view-01.png",
+          "sha256": "f56e1d1f6fea425cd3684cd12d21b72e12208af120ce3788d543df4f32c41170",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-06/before/view-02.png",
+          "sha256": "7c64bba464b6ba5e2b9139254517150b1e3c61ada8049cc908ce8f6760bc4206",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-06/before/view-03.png",
+          "sha256": "2c548cb4de92b24a927c69ea8d31c4e1ce07350dd3b43b05f7ac0c0d8a1148bd",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-06/before/view-04.png",
+          "sha256": "5c9350fa20036d4006e2ca954f2dff79ff0f7833f802ba3ee521c05b3800ab3c",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-06/before/view-05.png",
+          "sha256": "bb14a41b0ffab5564aa9dbb925cac3716774f9e1d5acf6df5af414ef9b0dc5a3",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-06/before/view-06.png",
+          "sha256": "148dc61b2fdc505cd0f04ad34cd581d909b6e2bd3bbeb5c57c1f82d24568b4b0",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-06/before/view-07.png",
+          "sha256": "6670224f483c25d0d1428efa541d3e68d4b1b94c6f019b1c7403bf6f9273feb0",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-06/before/view-08.png",
+          "sha256": "64d9ee3b9325e962cc119aa32624ee68f0e1b62628b09693fd8151a4df7cedeb",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-06/before/view-09.png",
+          "sha256": "3b2086c5b1c7ced4238073943714ed85adf714e1cddb9ad3cc8fd2d9d5c8b19f",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-06/before/view-10.png",
+          "sha256": "36cda0142a70b5a53fba468962807004220ed492c6073a2f15621fedb96efb9c",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "after": [
+        {
+          "path": "ten-view-pilot/room-06/after/view-01.png",
+          "sha256": "79a3525c6e569b6cb563b52f6a45c57e56a26e123ffc84afad742a08b30fbede",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-06/after/view-02.png",
+          "sha256": "c85a08964c67f1434ea570d0ca8311e1b3b3083d776daf3357881a9e01a27028",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-06/after/view-03.png",
+          "sha256": "ff642548bc9304570560dab01fbb7f75a7b6eafad395f694a184c51cfe8c1b16",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-06/after/view-04.png",
+          "sha256": "f8f677d9e612fa1079302983f2ddd3a1840990f804caf13155fc84e1d95c98b4",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-06/after/view-05.png",
+          "sha256": "b006be7ff210a6600a54ce1ef814545739b2ca5d0ff6ba2d8289e6f5643a551b",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-06/after/view-06.png",
+          "sha256": "e1b3fba23b80cf1855ffd632082115e74e6f7f5eb6e27cf9c13a2ad862836201",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-06/after/view-07.png",
+          "sha256": "80f956efc39c5fd874dedb1f28b3e624e07779791d7bf89214ba8055a7254608",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-06/after/view-08.png",
+          "sha256": "069dfcff33629697e78b919f4c6df28c427ed270568f56657af0c13d8e453eff",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-06/after/view-09.png",
+          "sha256": "22953cf8f2f055fa344869cddb8b26e1e68e9edb55c76b146c76594b55d77fb1",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-06/after/view-10.png",
+          "sha256": "8af1f39b556277bba8c2527c727a508a2d61d5a80364b471323bb3601a19d1e9",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "different_pairs": 10,
+      "render_settings": {
+        "engine": "BLENDER_EEVEE",
+        "resolution_x": 800,
+        "resolution_y": 800,
+        "resolution_percentage": 100,
+        "pixel_aspect_x": 1.0,
+        "pixel_aspect_y": 1.0,
+        "film_transparent": false,
+        "use_compositing": true,
+        "use_sequencer": true,
+        "filter_size": 1.5,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "compression": 15,
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0,
+        "display_device": "sRGB",
+        "eevee_render_samples": 64
+      }
+    },
+    {
+      "room": 7,
+      "status": "generated_unreviewed",
+      "source_blend": "batch-b/review-v4/room07_study.blend",
+      "source_sha256": "9a296f8671949457a9a451a85d76a5fa22bdabcbbf744586dae0be86b3fe4cd7",
+      "variant_blend": "variants/room-07-added.blend",
+      "variant_sha256": "843cebb3dec3b92577b5ade09651dc2eb9b206c56235fb1c25788267169f83c7",
+      "edit": {
+        "kind": "added",
+        "object": "pilot_added_storage_box",
+        "support": "floor",
+        "location_xyz_m": [
+          1.6,
+          -0.4,
+          0.13
+        ],
+        "color_rgb": [
+          0.72,
+          0.18,
+          0.14
+        ],
+        "visible_views_after": 6
+      },
+      "cameras": [
+        {
+          "name": "pilot_camera_01",
+          "location_xyz_m": [
+            0.8,
+            1.85,
+            1.7
+          ],
+          "rotation_quaternion": [
+            0.3227354,
+            0.2305635,
+            0.533622,
+            0.7469471
+          ]
+        },
+        {
+          "name": "pilot_camera_02",
+          "location_xyz_m": [
+            -2.28,
+            -1.78,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7007767,
+            0.5626722,
+            -0.2745598,
+            -0.3419489
+          ]
+        },
+        {
+          "name": "pilot_camera_03",
+          "location_xyz_m": [
+            2.28,
+            1.78,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3419489,
+            0.2745599,
+            0.5626721,
+            0.7007767
+          ]
+        },
+        {
+          "name": "pilot_camera_04",
+          "location_xyz_m": [
+            0.965214,
+            1.778556,
+            1.7
+          ],
+          "rotation_quaternion": [
+            0.3428061,
+            0.2469852,
+            0.5298213,
+            0.7353719
+          ]
+        },
+        {
+          "name": "pilot_camera_05",
+          "location_xyz_m": [
+            -2.390768,
+            -1.638118,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.689845,
+            0.5541202,
+            -0.2917667,
+            -0.3632313
+          ]
+        },
+        {
+          "name": "pilot_camera_06",
+          "location_xyz_m": [
+            2.390768,
+            1.638118,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3632313,
+            0.2917667,
+            0.5541201,
+            0.689845
+          ]
+        },
+        {
+          "name": "pilot_camera_07",
+          "location_xyz_m": [
+            0.634786,
+            1.921444,
+            1.7
+          ],
+          "rotation_quaternion": [
+            0.3010975,
+            0.213443,
+            0.5374861,
+            0.7582157
+          ]
+        },
+        {
+          "name": "pilot_camera_08",
+          "location_xyz_m": [
+            -2.169232,
+            -1.921882,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7108251,
+            0.5709725,
+            -0.2572302,
+            -0.3202355
+          ]
+        },
+        {
+          "name": "pilot_camera_09",
+          "location_xyz_m": [
+            2.169232,
+            1.921882,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3202355,
+            0.2572302,
+            0.5709724,
+            0.710825
+          ]
+        },
+        {
+          "name": "pilot_camera_10",
+          "location_xyz_m": [
+            1.130429,
+            1.707112,
+            1.7
+          ],
+          "rotation_quaternion": [
+            0.3613058,
+            0.2626613,
+            0.5260907,
+            0.7236683
+          ]
+        }
+      ],
+      "before": [
+        {
+          "path": "ten-view-pilot/room-07/before/view-01.png",
+          "sha256": "19e90f7cfde50285788322f82ddb29574ca01d6a6ae427a89e67f36e0984bd56",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-07/before/view-02.png",
+          "sha256": "61a9e8bda8967ae6426b7f4cd0eb83c44e1fae439e2c0d668481a3f3ae74a4fa",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-07/before/view-03.png",
+          "sha256": "564f64a2310e1d73b44a9c10181f5c6bf9f6869740d41b6659f822dc7cd48ab6",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-07/before/view-04.png",
+          "sha256": "e3a25befac9219a074859e7cccf0dfd5676d7eafb4272d9698f57effeb2474b3",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-07/before/view-05.png",
+          "sha256": "2a6ec42700c98cf3016d10cc794d21c7667f3c4668b4f6e637260a8cc17f8989",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-07/before/view-06.png",
+          "sha256": "e290bc5580abc71873809c8696531154ec3ae7f10748999abf76324bf42301d1",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-07/before/view-07.png",
+          "sha256": "db9c9c9055d1aa14a95c4cb3ddf0113adf2cbce49fae00474117df8cb2091e57",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-07/before/view-08.png",
+          "sha256": "62ce5e86bbb370b50cbeb5b95891eb089ce9114a951ba4cce90e2b20bf8c4372",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-07/before/view-09.png",
+          "sha256": "6876fd1bbf515582dc52d65876c6b67135523a30fafb08e79283b80c8777389d",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-07/before/view-10.png",
+          "sha256": "791adbade4651f1a381769258e50a69289fe639740207e662713fa788b1d8522",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "after": [
+        {
+          "path": "ten-view-pilot/room-07/after/view-01.png",
+          "sha256": "b4be0522540850ed360488d22e93b25030b0e568d9bf04ae5169421c0ed66752",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-07/after/view-02.png",
+          "sha256": "8941d10c13e00493026586322662c47f34c5ad769bd0e27328c04a8cfa570977",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-07/after/view-03.png",
+          "sha256": "67bfe1d32bfac1557f13452b3df1ac6cf51733648026aaae82bace918d96537b",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-07/after/view-04.png",
+          "sha256": "6f406e1b5f806c37f1e2ebe455c5391da75b1be834140b68668534480020610a",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-07/after/view-05.png",
+          "sha256": "8e72b6811a9e59d7574f10cb6bfae7c3cb75d8246db65605e8d8709414a44447",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-07/after/view-06.png",
+          "sha256": "7ea017eb6053a9c7f2b8ece787a2895b727054a3237014e145dc60a29569e0c5",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-07/after/view-07.png",
+          "sha256": "c8ce186708542e2731ab37cabb9543bee11c73dda69b10240dd883154db9a6b3",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-07/after/view-08.png",
+          "sha256": "cb33dfa8cf06b8657759392b4098c9fd825895a8d84388ec1ce8bda59e465916",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-07/after/view-09.png",
+          "sha256": "e4fa08ab1b5ebd604c18c99c6e8333cb6e2506d2cd017da4d70606d2cc9562dc",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-07/after/view-10.png",
+          "sha256": "b145af11974865d4088e7946cb9c42263b5d6540d68cf51f9d7dfe4e1cc4b8b2",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "different_pairs": 10,
+      "render_settings": {
+        "engine": "BLENDER_EEVEE",
+        "resolution_x": 800,
+        "resolution_y": 800,
+        "resolution_percentage": 100,
+        "pixel_aspect_x": 1.0,
+        "pixel_aspect_y": 1.0,
+        "film_transparent": false,
+        "use_compositing": true,
+        "use_sequencer": true,
+        "filter_size": 1.5,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "compression": 15,
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0,
+        "display_device": "sRGB",
+        "eevee_render_samples": 64
+      }
+    },
+    {
+      "room": 8,
+      "status": "generated_unreviewed",
+      "source_blend": "batch-c/review-v4/room_08_bedroom.blend",
+      "source_sha256": "f9ca99afaed174716147126aa72cd90d8df9d35de9583ce8ab40bdf98dd5fbae",
+      "variant_blend": "variants/room-08-removed.blend",
+      "variant_sha256": "b73bc06bc398ebd5f2a1ab285da9ff2324c7d36e2c30c9d1ab456c18d122c650",
+      "edit": {
+        "kind": "removed",
+        "object": "challenge_slipper_left",
+        "members": [
+          "challenge_slipper_left"
+        ],
+        "origin": {
+          "support": null,
+          "support_point_xyz_m": [
+            -0.25,
+            -0.65,
+            -0.16
+          ],
+          "note": "no named surface within 0.8 m below the object"
+        },
+        "eligible_count": 9,
+        "visible_views_before": 8,
+        "excluded_candidates": [
+          {
+            "name": "challenge_dresser_tray",
+            "resting_objects": [
+              "challenge_ring"
+            ]
+          }
+        ]
+      },
+      "cameras": [
+        {
+          "name": "pilot_camera_01",
+          "location_xyz_m": [
+            -1.15,
+            -1.9,
+            1.7
+          ],
+          "rotation_quaternion": [
+            0.8430435,
+            0.5377197,
+            -0.0062517,
+            -0.0098015
+          ]
+        },
+        {
+          "name": "pilot_camera_02",
+          "location_xyz_m": [
+            0.75,
+            1.85,
+            1.7
+          ],
+          "rotation_quaternion": [
+            0.3452282,
+            0.2318222,
+            0.5069907,
+            0.7550075
+          ]
+        },
+        {
+          "name": "pilot_camera_03",
+          "location_xyz_m": [
+            -1.30399,
+            -1.806795,
+            1.7
+          ],
+          "rotation_quaternion": [
+            0.8456597,
+            0.5321259,
+            -0.0219695,
+            -0.0349142
+          ]
+        },
+        {
+          "name": "pilot_camera_04",
+          "location_xyz_m": [
+            0.916813,
+            1.782373,
+            1.7
+          ],
+          "rotation_quaternion": [
+            0.3649209,
+            0.2478671,
+            0.5042499,
+            0.7423792
+          ]
+        },
+        {
+          "name": "pilot_camera_05",
+          "location_xyz_m": [
+            -0.99601,
+            -1.993204,
+            1.7
+          ],
+          "rotation_quaternion": [
+            0.8395225,
+            0.5430856,
+            0.0087582,
+            0.0135387
+          ]
+        },
+        {
+          "name": "pilot_camera_06",
+          "location_xyz_m": [
+            0.583187,
+            1.917627,
+            1.7
+          ],
+          "rotation_quaternion": [
+            0.3237313,
+            0.2150528,
+            0.5098311,
+            0.767478
+          ]
+        },
+        {
+          "name": "pilot_camera_07",
+          "location_xyz_m": [
+            -1.45798,
+            -1.713591,
+            1.7
+          ],
+          "rotation_quaternion": [
+            0.8471504,
+            0.5263573,
+            -0.0383632,
+            -0.061744
+          ]
+        },
+        {
+          "name": "pilot_camera_08",
+          "location_xyz_m": [
+            1.083626,
+            1.714746,
+            1.7
+          ],
+          "rotation_quaternion": [
+            0.3828592,
+            0.2631501,
+            0.5015957,
+            0.7297758
+          ]
+        },
+        {
+          "name": "pilot_camera_09",
+          "location_xyz_m": [
+            -0.84202,
+            -2.086409,
+            1.7
+          ],
+          "rotation_quaternion": [
+            0.8353022,
+            0.5481846,
+            0.0230427,
+            0.0351116
+          ]
+        },
+        {
+          "name": "pilot_camera_10",
+          "location_xyz_m": [
+            0.416374,
+            1.985254,
+            1.7
+          ],
+          "rotation_quaternion": [
+            0.3004307,
+            0.1976156,
+            0.5127859,
+            0.7795768
+          ]
+        }
+      ],
+      "before": [
+        {
+          "path": "ten-view-pilot/room-08/before/view-01.png",
+          "sha256": "4c9d0c8b874e579f7c00842b623db07bc0307ae4da2da1cfc47fac948df68867",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-08/before/view-02.png",
+          "sha256": "54b8cbf3a9080af92683e926fb87fdfc20ebaaff2543d9d22ba0f8c210f744c6",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-08/before/view-03.png",
+          "sha256": "98ad34b719d3507130e7d6b7f30a4e9d71e8ffa37fd85ab20ad94828a11d4e05",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-08/before/view-04.png",
+          "sha256": "4f6eb9ed6242d3d3e4256d5b9dc059e2ae06dc872dc11af3c62fa343ffb4bcab",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-08/before/view-05.png",
+          "sha256": "933141d132c350fa2efe734a429bafe810af35546b6b2a5ebc731cc5b9f3b980",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-08/before/view-06.png",
+          "sha256": "b49a63a28de33ceabc28810282061627093ef99d34d4a4b91ee47eacabaa17b2",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-08/before/view-07.png",
+          "sha256": "4212d2ca09a3c18879fb95951e851554192fcd6d1e759586c5a4f98b82a1370d",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-08/before/view-08.png",
+          "sha256": "f7bb96e2c294bb999ab98d2d1aa7bf2ac48b5cf97f69e7eb9412d3130e03d175",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-08/before/view-09.png",
+          "sha256": "d420a27f109a2400f6bbdf3b3ac7c59c4c9bd372f89e95fd32b05d1733de70a5",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-08/before/view-10.png",
+          "sha256": "cfd8d432e79028d3ccb84ab54f912a0fe2bf4a28cf9269d23b3f1573c139d24b",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "after": [
+        {
+          "path": "ten-view-pilot/room-08/after/view-01.png",
+          "sha256": "5d8a8c03a8787b09f8489feaa9dac3184d5ea0da7b1df41978813284aad4888d",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-08/after/view-02.png",
+          "sha256": "e3e52c2f405ba3a02ade2be3065628196559920eedae15c23660109bb180b4c4",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-08/after/view-03.png",
+          "sha256": "e3945c7a5f47607e71364c681d7e2bfae690239eda75cb073599c746ae33f5c4",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-08/after/view-04.png",
+          "sha256": "f0b0ea2bd65185334492cb8eb3d990ea01ca682aeb19dcdf2b5a4a4907727b1a",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-08/after/view-05.png",
+          "sha256": "8ba4e098a880a05ceea98505179bf14c7391e6f81638ba81e3a3b1ede2c18730",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-08/after/view-06.png",
+          "sha256": "14a660823551288f38d13c372dbda68591884bdc6e88347e7c9125a659f77139",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-08/after/view-07.png",
+          "sha256": "3acd560b9ffd8b1b64441cbd7caf3463530c4593ebfb35644a7a2c541b797036",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-08/after/view-08.png",
+          "sha256": "d5ffa3648ee09f6c58e5e8b40ed814d4eeade3027ddf3c6412e3fa0f8da66b72",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-08/after/view-09.png",
+          "sha256": "85b16f00c7db15290838e0e8df99585660f3e0ff291fcc866b8ce457fc182ef2",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-08/after/view-10.png",
+          "sha256": "5ae80cf74fac481c6d2cbaa1c4006e22f7141d09876b80b66ee754efd7d662c0",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "different_pairs": 10,
+      "render_settings": {
+        "engine": "BLENDER_EEVEE",
+        "resolution_x": 800,
+        "resolution_y": 800,
+        "resolution_percentage": 100,
+        "pixel_aspect_x": 1.0,
+        "pixel_aspect_y": 1.0,
+        "film_transparent": false,
+        "use_compositing": true,
+        "use_sequencer": true,
+        "filter_size": 1.5,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "compression": 15,
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0,
+        "display_device": "sRGB",
+        "eevee_render_samples": 32
+      }
+    },
+    {
+      "room": 9,
+      "status": "generated_unreviewed",
+      "source_blend": "batch-c/review-v4/room_09_kitchen_dining.blend",
+      "source_sha256": "037a1de04051cb43adbc1aa1a8bf3ea1e2309d2178e857cb4bb49009c5c1aaa2",
+      "variant_blend": "variants/room-09-added.blend",
+      "variant_sha256": "90ea08cefe53ac90a3f982e8e33a3162491175f79a76bcd7d2ae0a35667c048f",
+      "edit": {
+        "kind": "added",
+        "object": "pilot_added_book",
+        "support": "dining_table",
+        "location_xyz_m": [
+          1.05,
+          -0.49,
+          0.86
+        ],
+        "color_rgb": [
+          0.72,
+          0.55,
+          0.1
+        ],
+        "visible_views_after": 7
+      },
+      "cameras": [
+        {
+          "name": "pilot_camera_01",
+          "location_xyz_m": [
+            2.78,
+            -2.28,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.6929163,
+            0.5804654,
+            0.2746533,
+            0.3278606
+          ]
+        },
+        {
+          "name": "pilot_camera_02",
+          "location_xyz_m": [
+            -0.7,
+            -1.8,
+            1.7
+          ],
+          "rotation_quaternion": [
+            0.8437907,
+            0.5358679,
+            -0.0157472,
+            -0.0247959
+          ]
+        },
+        {
+          "name": "pilot_camera_03",
+          "location_xyz_m": [
+            2.78,
+            2.28,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3278606,
+            0.2746533,
+            0.5804654,
+            0.6929163
+          ]
+        },
+        {
+          "name": "pilot_camera_04",
+          "location_xyz_m": [
+            2.665854,
+            -2.419178,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7024779,
+            0.5886663,
+            0.2569119,
+            0.3065828
+          ]
+        },
+        {
+          "name": "pilot_camera_05",
+          "location_xyz_m": [
+            -0.867761,
+            -1.73476,
+            1.7
+          ],
+          "rotation_quaternion": [
+            0.8444678,
+            0.5320645,
+            -0.0327808,
+            -0.0520282
+          ]
+        },
+        {
+          "name": "pilot_camera_06",
+          "location_xyz_m": [
+            2.894146,
+            2.140822,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3487469,
+            0.292245,
+            0.5719482,
+            0.6825275
+          ]
+        },
+        {
+          "name": "pilot_camera_07",
+          "location_xyz_m": [
+            2.894146,
+            -2.140822,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.6825275,
+            0.5719482,
+            0.2922449,
+            0.348747
+          ]
+        },
+        {
+          "name": "pilot_camera_08",
+          "location_xyz_m": [
+            -0.532239,
+            -1.86524,
+            1.7
+          ],
+          "rotation_quaternion": [
+            0.8418868,
+            0.5396521,
+            0.000808,
+            0.0012606
+          ]
+        },
+        {
+          "name": "pilot_camera_09",
+          "location_xyz_m": [
+            2.665854,
+            2.419178,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3065827,
+            0.256912,
+            0.5886663,
+            0.7024779
+          ]
+        },
+        {
+          "name": "pilot_camera_10",
+          "location_xyz_m": [
+            2.551707,
+            -2.558357,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7111351,
+            0.5964952,
+            0.2391489,
+            0.2851108
+          ]
+        }
+      ],
+      "before": [
+        {
+          "path": "ten-view-pilot/room-09/before/view-01.png",
+          "sha256": "2a313cb460c8189f622fb784b95369113fb15a6192d089f53d070361207a44b0",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-09/before/view-02.png",
+          "sha256": "0945c720253ce32bad83b425c5428b72c8711bb6e69770cf900f7ab33514d184",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-09/before/view-03.png",
+          "sha256": "10d565f0b290aa9ae989f585964835008b579a5674e22c20388eeadcb2932123",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-09/before/view-04.png",
+          "sha256": "543415b9a09ac38afd1e345de2dd4bec99b7d852082d790a32bb75886cc02ccb",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-09/before/view-05.png",
+          "sha256": "85585c84fd5adcd38f4d2a839aff5f7fd3366e19f46c022b774f26e128e4db28",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-09/before/view-06.png",
+          "sha256": "1b0b56ac899bdc9dcaac6a47f6fe7b2274424e327a5d2885b867900a2cbb439c",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-09/before/view-07.png",
+          "sha256": "66438a4772d04bba379054967633269dca1e62f6d307c7b295d7b173f1405363",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-09/before/view-08.png",
+          "sha256": "9717a2e9a203f9b378cf89b4df0c84565d75a7f5702b0ef24c6a9739e2d9ceca",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-09/before/view-09.png",
+          "sha256": "3ea542d64e106e5562f9b9ccc6d9eb843366ba52ad5fdd8a8f286639983a49af",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-09/before/view-10.png",
+          "sha256": "e482194c49406dd0400bdb1613058ae711a8a1ae539335570ad58b3e565a318e",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "after": [
+        {
+          "path": "ten-view-pilot/room-09/after/view-01.png",
+          "sha256": "2481f5e75cf4685aaaf60293194844763ff04c89ebdcf7ea37cc0110b34b15f6",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-09/after/view-02.png",
+          "sha256": "a0d521d717e23d2405e52472e8833cc577963284070146b54a26a44bf4be2b1e",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-09/after/view-03.png",
+          "sha256": "f34e1553899fff4d52c9e487723801fd41987b0af16f210ebb7ff89a317dd2b9",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-09/after/view-04.png",
+          "sha256": "9b943633bc19ee2422e8521524dfb168cd5ce12ba7661d5d6ed6f0b89e4ea39e",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-09/after/view-05.png",
+          "sha256": "8e4c3e4c2378cea2288539c31135ad6d41d7c302f4b30ba2aee58e300db323bb",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-09/after/view-06.png",
+          "sha256": "a8bcb1e60e316650e51ce978f24e93928ab454b009ed451cb874421cf845cea6",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-09/after/view-07.png",
+          "sha256": "0bbb25317ec68517d58be93f36b873541028e36410c67fd9992babd73c930b01",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-09/after/view-08.png",
+          "sha256": "09a9f94acc9d9e9ef3cfc6b06401af21979136317bafc3b1624fa4fdd9ac51d2",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-09/after/view-09.png",
+          "sha256": "33f2b41140b7d315501bf0ac6076056f0aec9844423ca8419d4f6c1c619c3708",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-09/after/view-10.png",
+          "sha256": "d78e6302f05cc1458c038f65fd3c82a372c31d597b2652407af851ff7e05764e",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "different_pairs": 10,
+      "render_settings": {
+        "engine": "BLENDER_EEVEE",
+        "resolution_x": 800,
+        "resolution_y": 800,
+        "resolution_percentage": 100,
+        "pixel_aspect_x": 1.0,
+        "pixel_aspect_y": 1.0,
+        "film_transparent": false,
+        "use_compositing": true,
+        "use_sequencer": true,
+        "filter_size": 1.5,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "compression": 15,
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0,
+        "display_device": "sRGB",
+        "eevee_render_samples": 32
+      }
+    },
+    {
+      "room": 10,
+      "status": "generated_unreviewed",
+      "source_blend": "batch-c/review-v4/room_10_living_room.blend",
+      "source_sha256": "372834ddbf672633eca2d214717506c46e3abb5ea03a046d9934cc8afa50a79e",
+      "variant_blend": "variants/room-10-removed.blend",
+      "variant_sha256": "4369640c26cb2b23ad564474c9067bdac2214c3d6a9bb66af08d12ebe610f6ca",
+      "edit": {
+        "kind": "removed",
+        "object": "challenge_sofa_cushion_left",
+        "members": [
+          "challenge_sofa_cushion_left"
+        ],
+        "origin": {
+          "support": "sofa",
+          "support_point_xyz_m": [
+            -1.78,
+            0.95,
+            0.075
+          ],
+          "note": null
+        },
+        "eligible_count": 8,
+        "visible_views_before": 7,
+        "excluded_candidates": []
+      },
+      "cameras": [
+        {
+          "name": "pilot_camera_01",
+          "location_xyz_m": [
+            2.78,
+            -2.28,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.6929163,
+            0.5804654,
+            0.2746533,
+            0.3278606
+          ]
+        },
+        {
+          "name": "pilot_camera_02",
+          "location_xyz_m": [
+            2.78,
+            2.28,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3278606,
+            0.2746533,
+            0.5804654,
+            0.6929163
+          ]
+        },
+        {
+          "name": "pilot_camera_03",
+          "location_xyz_m": [
+            2.665854,
+            -2.419178,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7024779,
+            0.5886663,
+            0.2569119,
+            0.3065828
+          ]
+        },
+        {
+          "name": "pilot_camera_04",
+          "location_xyz_m": [
+            2.894146,
+            2.140822,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3487469,
+            0.292245,
+            0.5719482,
+            0.6825275
+          ]
+        },
+        {
+          "name": "pilot_camera_05",
+          "location_xyz_m": [
+            2.894146,
+            -2.140822,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.6825275,
+            0.5719482,
+            0.2922449,
+            0.348747
+          ]
+        },
+        {
+          "name": "pilot_camera_06",
+          "location_xyz_m": [
+            2.665854,
+            2.419178,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3065827,
+            0.256912,
+            0.5886663,
+            0.7024779
+          ]
+        },
+        {
+          "name": "pilot_camera_07",
+          "location_xyz_m": [
+            2.551707,
+            -2.558357,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.7111351,
+            0.5964952,
+            0.2391489,
+            0.2851108
+          ]
+        },
+        {
+          "name": "pilot_camera_08",
+          "location_xyz_m": [
+            3.008293,
+            2.001643,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.3690572,
+            0.3095627,
+            0.5631783,
+            0.671415
+          ]
+        },
+        {
+          "name": "pilot_camera_09",
+          "location_xyz_m": [
+            3.008293,
+            -2.001643,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.671415,
+            0.5631782,
+            0.3095626,
+            0.3690571
+          ]
+        },
+        {
+          "name": "pilot_camera_10",
+          "location_xyz_m": [
+            2.551707,
+            2.558357,
+            1.72
+          ],
+          "rotation_quaternion": [
+            0.2851108,
+            0.2391489,
+            0.5964952,
+            0.711135
+          ]
+        }
+      ],
+      "before": [
+        {
+          "path": "ten-view-pilot/room-10/before/view-01.png",
+          "sha256": "24f2d60823043fe6c23be1f9aab0e977d260a5a32a39313ef72d81c55a075b2b",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-10/before/view-02.png",
+          "sha256": "e976e2dcdee6a02a28d9e9a23a12add50a146cbb205aac58a1e503d49722835e",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-10/before/view-03.png",
+          "sha256": "295629cc7cb3e115cb0e8e2e513443364e5f811a1b8091a77b6f51c353655dd8",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-10/before/view-04.png",
+          "sha256": "ab8bebc708395088ce59784c21979f72be4671aae3adf2faad73fb0495748fdb",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-10/before/view-05.png",
+          "sha256": "ff424fabe7a7b986e009e4fa672d32c9d07cacbb7124800de3aa585c65107f03",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-10/before/view-06.png",
+          "sha256": "3aea1f390ceb1ecbb15bf5756dbc610d5c5fb8ea7703b15359cad4634e3606ca",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-10/before/view-07.png",
+          "sha256": "4e71202a7c75425f066315df8585ef142aa66efd6ddaff80021b5b66cd5f4324",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-10/before/view-08.png",
+          "sha256": "e3ac480a237756c3cc60238c74252e2c17912d271c661851765d7afeea56707d",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-10/before/view-09.png",
+          "sha256": "6fb88b369817275deddc79a9acd4e6c40214bfc84959c05c5b24be263dc6531c",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-10/before/view-10.png",
+          "sha256": "4f3bae73d4bbd166e72d9d1902c12a8f8ea8567e062c5a6cf80e4a232f47a750",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "after": [
+        {
+          "path": "ten-view-pilot/room-10/after/view-01.png",
+          "sha256": "48c006e2fe25c5d8e9750f3613210e82931867bfcaafd26655b7fc0d175353a3",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-10/after/view-02.png",
+          "sha256": "a820733810923094474be00d969a3a7de920635e60155244773d15484849f976",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-10/after/view-03.png",
+          "sha256": "cfab9c1f7455c28cc4fa71d1bc727b0a93cb65284b101b310f9336f6d7199947",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-10/after/view-04.png",
+          "sha256": "5e6626eb4edc67d0b25935d07ab6aae3cdc6eb14e2e53c663a973279c64ca733",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-10/after/view-05.png",
+          "sha256": "0fade9ef66a73d4a46e7998491d3abbdfcc835f9d13357a0ee8222499d6e219e",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-10/after/view-06.png",
+          "sha256": "17edee114528000c67442293c47076b7add19f69999a8b09ddf076e3ed83fd4c",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-10/after/view-07.png",
+          "sha256": "91bd602907610b1dd94028c3c8c3aaffa9a5612122912abd3acd0e55547997bc",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-10/after/view-08.png",
+          "sha256": "7448485ec8ffc4aaadb69c40cc58eadee1bec56ec471d19b3741b419d9f6aeda",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-10/after/view-09.png",
+          "sha256": "668967b6f12c55aed6ba9a127e3978677697063258719ee00cfb22e24b59af83",
+          "width_px": 800,
+          "height_px": 800
+        },
+        {
+          "path": "ten-view-pilot/room-10/after/view-10.png",
+          "sha256": "8f16cb1604d57d9eb345df00d260e368249a91f2c67cc7933dfbee1ec06f4e9c",
+          "width_px": 800,
+          "height_px": 800
+        }
+      ],
+      "different_pairs": 10,
+      "render_settings": {
+        "engine": "BLENDER_EEVEE",
+        "resolution_x": 800,
+        "resolution_y": 800,
+        "resolution_percentage": 100,
+        "pixel_aspect_x": 1.0,
+        "pixel_aspect_y": 1.0,
+        "film_transparent": false,
+        "use_compositing": true,
+        "use_sequencer": true,
+        "filter_size": 1.5,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8",
+        "compression": 15,
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0,
+        "display_device": "sRGB",
+        "eevee_render_samples": 32
+      }
+    }
+  ]
+}

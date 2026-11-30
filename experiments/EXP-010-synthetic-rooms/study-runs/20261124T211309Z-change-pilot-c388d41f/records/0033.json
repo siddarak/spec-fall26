@@ -1,0 +1,144 @@
+{
+  "item_id": "room-09-10",
+  "kind": "change",
+  "room": 9,
+  "views": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "model": {
+    "tag": "gemma4:e4b-it-q4_K_M",
+    "digest": "dc35e8d9c6061baa6f0fa870975ab6932e2542b579b13ea0f199fa4bb7300c9c"
+  },
+  "prompt": "You are comparing two sets of images of the same room. Images 1 through 10 are BEFORE views. Images 11 through 20 are AFTER views. Within each set, the camera view numbers, in order, are: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. Compare the two sets using visible evidence only. Return one JSON object with exactly these keys: `change_type`, `object`, `location`, `evidence_views`, `other_changes`. `change_type` must be one of `ADDED`, `REMOVED`, `NO_CHANGE`, or `CANNOT_TELL`. If an object was added or removed, describe the specific object and where it is visible, using enough accurate detail to distinguish it from similar objects. For a removal, give its BEFORE location. For an addition, give its AFTER location. Use an empty string for object or location if there is no answerable changed object. `evidence_views` is a list of the camera view numbers that support the answer. `other_changes` is a list of other changes only if clearly visible. If the images are insufficient, choose `CANNOT_TELL` rather than guessing. Do not infer changes from object category alone.",
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "seed": 20261124
+  },
+  "think": false,
+  "truncate_requested": false,
+  "started_at_utc": "2026-11-24T21:54:24.056+00:00",
+  "ordered_images": [
+    {
+      "path": "room-09/before/view-01.png",
+      "sha256": "2a313cb460c8189f622fb784b95369113fb15a6192d089f53d070361207a44b0",
+      "size_bytes": 792310
+    },
+    {
+      "path": "room-09/before/view-02.png",
+      "sha256": "0945c720253ce32bad83b425c5428b72c8711bb6e69770cf900f7ab33514d184",
+      "size_bytes": 748508
+    },
+    {
+      "path": "room-09/before/view-03.png",
+      "sha256": "10d565f0b290aa9ae989f585964835008b579a5674e22c20388eeadcb2932123",
+      "size_bytes": 757550
+    },
+    {
+      "path": "room-09/before/view-04.png",
+      "sha256": "543415b9a09ac38afd1e345de2dd4bec99b7d852082d790a32bb75886cc02ccb",
+      "size_bytes": 788792
+    },
+    {
+      "path": "room-09/before/view-05.png",
+      "sha256": "85585c84fd5adcd38f4d2a839aff5f7fd3366e19f46c022b774f26e128e4db28",
+      "size_bytes": 744665
+    },
+    {
+      "path": "room-09/before/view-06.png",
+      "sha256": "1b0b56ac899bdc9dcaac6a47f6fe7b2274424e327a5d2885b867900a2cbb439c",
+      "size_bytes": 759262
+    },
+    {
+      "path": "room-09/before/view-07.png",
+      "sha256": "66438a4772d04bba379054967633269dca1e62f6d307c7b295d7b173f1405363",
+      "size_bytes": 792566
+    },
+    {
+      "path": "room-09/before/view-08.png",
+      "sha256": "9717a2e9a203f9b378cf89b4df0c84565d75a7f5702b0ef24c6a9739e2d9ceca",
+      "size_bytes": 752020
+    },
+    {
+      "path": "room-09/before/view-09.png",
+      "sha256": "3ea542d64e106e5562f9b9ccc6d9eb843366ba52ad5fdd8a8f286639983a49af",
+      "size_bytes": 753715
+    },
+    {
+      "path": "room-09/before/view-10.png",
+      "sha256": "e482194c49406dd0400bdb1613058ae711a8a1ae539335570ad58b3e565a318e",
+      "size_bytes": 788323
+    },
+    {
+      "path": "room-09/after/view-01.png",
+      "sha256": "2481f5e75cf4685aaaf60293194844763ff04c89ebdcf7ea37cc0110b34b15f6",
+      "size_bytes": 794122
+    },
+    {
+      "path": "room-09/after/view-02.png",
+      "sha256": "a0d521d717e23d2405e52472e8833cc577963284070146b54a26a44bf4be2b1e",
+      "size_bytes": 748440
+    },
+    {
+      "path": "room-09/after/view-03.png",
+      "sha256": "f34e1553899fff4d52c9e487723801fd41987b0af16f210ebb7ff89a317dd2b9",
+      "size_bytes": 758410
+    },
+    {
+      "path": "room-09/after/view-04.png",
+      "sha256": "9b943633bc19ee2422e8521524dfb168cd5ce12ba7661d5d6ed6f0b89e4ea39e",
+      "size_bytes": 790516
+    },
+    {
+      "path": "room-09/after/view-05.png",
+      "sha256": "8e4c3e4c2378cea2288539c31135ad6d41d7c302f4b30ba2aee58e300db323bb",
+      "size_bytes": 744857
+    },
+    {
+      "path": "room-09/after/view-06.png",
+      "sha256": "a8bcb1e60e316650e51ce978f24e93928ab454b009ed451cb874421cf845cea6",
+      "size_bytes": 760330
+    },
+    {
+      "path": "room-09/after/view-07.png",
+      "sha256": "0bbb25317ec68517d58be93f36b873541028e36410c67fd9992babd73c930b01",
+      "size_bytes": 794175
+    },
+    {
+      "path": "room-09/after/view-08.png",
+      "sha256": "09a9f94acc9d9e9ef3cfc6b06401af21979136317bafc3b1624fa4fdd9ac51d2",
+      "size_bytes": 752215
+    },
+    {
+      "path": "room-09/after/view-09.png",
+      "sha256": "33f2b41140b7d315501bf0ac6076056f0aec9844423ca8419d4f6c1c619c3708",
+      "size_bytes": 754333
+    },
+    {
+      "path": "room-09/after/view-10.png",
+      "sha256": "d78e6302f05cc1458c038f65fd3c82a372c31d597b2652407af851ff7e05764e",
+      "size_bytes": 790124
+    }
+  ],
+  "request_sha256": "1d869559152c2e9e0c84e074ff52ce1d8cb6390cf81c793437a65182e89c8c31",
+  "http_status": 200,
+  "raw_response_body": "{\"model\":\"gemma4:e4b-it-q4_K_M\",\"created_at\":\"2026-11-24T21:54:43.872363Z\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"change_type\\\": \\\"ADDED\\\",\\n  \\\"object\\\": \\\"a small green plant\\\",\\n  \\\"location\\\": \\\"on the table near the right side\\\",\\n  \\\"evidence_views\\\": [\\n    \\\"12\\\"\\n  ],\\n  \\\"other_changes\\\": []\\n}\\n```\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":19713567084,\"load_duration\":4335031084,\"prompt_eval_count\":6103,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":13883956000,\"eval_count\":69,\"eval_duration\":926459000}",
+  "raw_response_sha256": "bd4200ff4b66dd2bc1141f5be6d46ce4745670476f3bdd199c700114880ed86e",
+  "done_reason": "stop",
+  "output_truncated": false,
+  "status": "ok",
+  "ended_at_utc": "2026-11-24T21:54:43.873+00:00",
+  "wall_seconds": 19.817184
+}

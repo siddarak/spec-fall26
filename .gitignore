@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.blend
+*.blend1
+/experiments/EXP-010-synthetic-rooms/change-pairs/image-only/ten-view-pilot/room-*/
+/synthetic-room-stimuli-*.zip

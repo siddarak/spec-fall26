@@ -1,0 +1,89 @@
+{
+  "item_id": "room-06-5",
+  "kind": "change",
+  "room": 6,
+  "views": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "model": {
+    "tag": "qwen3.5:4b-q4_K_M",
+    "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04"
+  },
+  "prompt": "You are comparing two sets of images of the same room. Images 1 through 5 are BEFORE views. Images 6 through 10 are AFTER views. Within each set, the camera view numbers, in order, are: 1, 2, 3, 4, 5. Compare the two sets using visible evidence only. Return one JSON object with exactly these keys: `change_type`, `object`, `location`, `evidence_views`, `other_changes`. `change_type` must be one of `ADDED`, `REMOVED`, `NO_CHANGE`, or `CANNOT_TELL`. If an object was added or removed, describe the specific object and where it is visible, using enough accurate detail to distinguish it from similar objects. For a removal, give its BEFORE location. For an addition, give its AFTER location. Use an empty string for object or location if there is no answerable changed object. `evidence_views` is a list of the camera view numbers that support the answer. `other_changes` is a list of other changes only if clearly visible. If the images are insufficient, choose `CANNOT_TELL` rather than guessing. Do not infer changes from object category alone.",
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "seed": 20261124
+  },
+  "think": false,
+  "truncate_requested": false,
+  "started_at_utc": "2026-11-24T23:09:20.519+00:00",
+  "ordered_images": [
+    {
+      "path": "room-06/before/view-01.png",
+      "sha256": "f56e1d1f6fea425cd3684cd12d21b72e12208af120ce3788d543df4f32c41170",
+      "size_bytes": 748230
+    },
+    {
+      "path": "room-06/before/view-02.png",
+      "sha256": "7c64bba464b6ba5e2b9139254517150b1e3c61ada8049cc908ce8f6760bc4206",
+      "size_bytes": 777412
+    },
+    {
+      "path": "room-06/before/view-03.png",
+      "sha256": "2c548cb4de92b24a927c69ea8d31c4e1ce07350dd3b43b05f7ac0c0d8a1148bd",
+      "size_bytes": 719073
+    },
+    {
+      "path": "room-06/before/view-04.png",
+      "sha256": "5c9350fa20036d4006e2ca954f2dff79ff0f7833f802ba3ee521c05b3800ab3c",
+      "size_bytes": 794363
+    },
+    {
+      "path": "room-06/before/view-05.png",
+      "sha256": "bb14a41b0ffab5564aa9dbb925cac3716774f9e1d5acf6df5af414ef9b0dc5a3",
+      "size_bytes": 775996
+    },
+    {
+      "path": "room-06/after/view-01.png",
+      "sha256": "79a3525c6e569b6cb563b52f6a45c57e56a26e123ffc84afad742a08b30fbede",
+      "size_bytes": 748208
+    },
+    {
+      "path": "room-06/after/view-02.png",
+      "sha256": "c85a08964c67f1434ea570d0ca8311e1b3b3083d776daf3357881a9e01a27028",
+      "size_bytes": 777250
+    },
+    {
+      "path": "room-06/after/view-03.png",
+      "sha256": "ff642548bc9304570560dab01fbb7f75a7b6eafad395f694a184c51cfe8c1b16",
+      "size_bytes": 718669
+    },
+    {
+      "path": "room-06/after/view-04.png",
+      "sha256": "f8f677d9e612fa1079302983f2ddd3a1840990f804caf13155fc84e1d95c98b4",
+      "size_bytes": 794363
+    },
+    {
+      "path": "room-06/after/view-05.png",
+      "sha256": "b006be7ff210a6600a54ce1ef814545739b2ca5d0ff6ba2d8289e6f5643a551b",
+      "size_bytes": 775810
+    }
+  ],
+  "request_sha256": "0e08f026bf73dc9111b64878a2feccbea9e83c23e48b109f347a37e6be18b910",
+  "http_status": 200,
+  "raw_response_body": "{\"model\":\"qwen3.5:4b-q4_K_M\",\"created_at\":\"2026-11-24T23:09:41.220003Z\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"change_type\\\": \\\"NO_CHANGE\\\",\\n  \\\"object\\\": \\\"\\\",\\n  \\\"location\\\": \\\"\\\",\\n  \\\"evidence_views\\\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],\\n  \\\"other_changes\\\": []\\n}\\n```\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":20642000500,\"load_duration\":1952490750,\"prompt_eval_count\":6531,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":17091930000,\"eval_count\":76,\"eval_duration\":1333005000}",
+  "raw_response_sha256": "3aaf817d3da69cfaecffb682a003e3bcfbd7fce9e7932b389e4313818ecf1b83",
+  "done_reason": "stop",
+  "output_truncated": false,
+  "status": "ok",
+  "ended_at_utc": "2026-11-24T23:09:41.220+00:00",
+  "wall_seconds": 20.700567
+}

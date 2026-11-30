@@ -1,0 +1,45 @@
+{
+  "item_id": "room-04-1",
+  "kind": "change",
+  "room": 4,
+  "views": [
+    1
+  ],
+  "model": {
+    "tag": "qwen3-vl:4b-instruct-q4_K_M",
+    "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+  },
+  "prompt": "You are comparing two sets of images of the same room. Images 1 through 1 are BEFORE views. Images 2 through 2 are AFTER views. Within each set, the camera view numbers, in order, are: 1. Compare the two sets using visible evidence only. Return one JSON object with exactly these keys: `change_type`, `object`, `location`, `evidence_views`, `other_changes`. `change_type` must be one of `ADDED`, `REMOVED`, `NO_CHANGE`, or `CANNOT_TELL`. If an object was added or removed, describe the specific object and where it is visible, using enough accurate detail to distinguish it from similar objects. For a removal, give its BEFORE location. For an addition, give its AFTER location. Use an empty string for object or location if there is no answerable changed object. `evidence_views` is a list of the camera view numbers that support the answer. `other_changes` is a list of other changes only if clearly visible. If the images are insufficient, choose `CANNOT_TELL` rather than guessing. Do not infer changes from object category alone.",
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "seed": 20261124
+  },
+  "think": false,
+  "truncate_requested": false,
+  "started_at_utc": "2026-11-24T22:41:45.108+00:00",
+  "ordered_images": [
+    {
+      "path": "room-04/before/view-01.png",
+      "sha256": "719a1f678f5818590183c4abf72da4050f0790871b438132873db95047eeaa6d",
+      "size_bytes": 758175
+    },
+    {
+      "path": "room-04/after/view-01.png",
+      "sha256": "41022427c8516e2fc3f3e4b584ccabfa828f4e8c1fa33799a3feb430f11e2335",
+      "size_bytes": 753799
+    }
+  ],
+  "request_sha256": "43bc8967c329f5acfaa058f5e631e3220e81c62571f31d29c3cae7e5eb66eeb8",
+  "http_status": 200,
+  "raw_response_body": "{\"model\":\"qwen3-vl:4b-instruct-q4_K_M\",\"created_at\":\"2026-11-24T22:41:54.965251Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"change_type\\\": \\\"REMOVED\\\",\\n  \\\"object\\\": \\\"plate with three balls\\\",\\n  \\\"location\\\": \\\"on the table\\\",\\n  \\\"evidence_views\\\": [1, 2],\\n  \\\"other_changes\\\": []\\n}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":9843077667,\"load_duration\":2808892042,\"prompt_eval_count\":2296,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":6190524000,\"eval_count\":49,\"eval_duration\":749859000}",
+  "raw_response_sha256": "fada95ecf917cf18e2ac2df16909bb43eaa462739b6ee2d3396fdfb4023138f4",
+  "done_reason": "stop",
+  "output_truncated": false,
+  "status": "ok",
+  "ended_at_utc": "2026-11-24T22:41:54.968+00:00",
+  "wall_seconds": 9.860283
+}

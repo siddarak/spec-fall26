@@ -1,0 +1,89 @@
+{
+  "item_id": "room-02-different_view",
+  "kind": "different_view",
+  "room": 2,
+  "views": [
+    1,
+    3,
+    5,
+    7,
+    9
+  ],
+  "model": {
+    "tag": "qwen3-vl:4b-instruct-q4_K_M",
+    "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+  },
+  "prompt": "You are comparing two sets of images of the same room. Images 1 through 5 are BEFORE views with camera view numbers 1, 3, 5, 7, 9. Images 6 through 10 are AFTER views with camera view numbers 2, 4, 6, 8, 10. The camera views differ between sets, so compare scene content rather than treating camera position itself as an object change. Compare the two sets using visible evidence only. Return one JSON object with exactly these keys: `change_type`, `object`, `location`, `evidence_views`, `other_changes`. `change_type` must be one of `ADDED`, `REMOVED`, `NO_CHANGE`, or `CANNOT_TELL`. If an object was added or removed, describe the specific object and where it is visible, using enough accurate detail to distinguish it from similar objects. For a removal, give its BEFORE location. For an addition, give its AFTER location. Use an empty string for object or location if there is no answerable changed object. `evidence_views` is a list of the camera view numbers that support the answer. `other_changes` is a list of other changes only if clearly visible. If the images are insufficient, choose `CANNOT_TELL` rather than guessing. Do not infer changes from object category alone.",
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "seed": 20261124
+  },
+  "think": false,
+  "truncate_requested": false,
+  "started_at_utc": "2026-11-24T22:28:05.745+00:00",
+  "ordered_images": [
+    {
+      "path": "room-02/before/view-01.png",
+      "sha256": "dba034a6803d935c9c1c28b06529a1b4436dda44172e2fb059a6476fea078400",
+      "size_bytes": 749082
+    },
+    {
+      "path": "room-02/before/view-03.png",
+      "sha256": "5734c147e75a6e68c9ad0bc88f390d36e59bd57212590ebc5ba19e8909dba2e9",
+      "size_bytes": 749712
+    },
+    {
+      "path": "room-02/before/view-05.png",
+      "sha256": "3fe1849d7f0184330fdfb763599b12819592248e78aa7d8131c3b246f2ac802a",
+      "size_bytes": 748461
+    },
+    {
+      "path": "room-02/before/view-07.png",
+      "sha256": "f1445a160b5e19e52705bf20eecd80764ce715bfffd726204ffca3ffea9cc7a6",
+      "size_bytes": 754338
+    },
+    {
+      "path": "room-02/before/view-09.png",
+      "sha256": "90e114e9954fc2425c38aab8fa62f594321fc5282f7b6730945311fd6d621ab0",
+      "size_bytes": 754266
+    },
+    {
+      "path": "room-02/before/view-02.png",
+      "sha256": "59278538b67e8a9a7c383f03636b109ea61bd061a462eebb814d5c09a7ba9a8c",
+      "size_bytes": 777017
+    },
+    {
+      "path": "room-02/before/view-04.png",
+      "sha256": "239d1e3fe3c5fe3d81645e904a45ae7f8a063fa1c0c774aafb9edda96f2c3391",
+      "size_bytes": 779235
+    },
+    {
+      "path": "room-02/before/view-06.png",
+      "sha256": "1cef92ff75402a2243779fd95b3341020c7f8c2f9d27df34d63aa4567a0724ad",
+      "size_bytes": 773892
+    },
+    {
+      "path": "room-02/before/view-08.png",
+      "sha256": "4f8768b0f3f903f9a721641ee7bb566396e7d187a96a2aac1bf0cc4602dd89e2",
+      "size_bytes": 776520
+    },
+    {
+      "path": "room-02/before/view-10.png",
+      "sha256": "077a1a72655a4ea2f173134416ffcb1caaf97de8a3bc0308ce0364ad9539d389",
+      "size_bytes": 770886
+    }
+  ],
+  "request_sha256": "bcd64b1e03fd673d248c2734b58ec2d0881f1917a03ef93da76788709f247edc",
+  "http_status": 200,
+  "raw_response_body": "{\"model\":\"qwen3-vl:4b-instruct-q4_K_M\",\"created_at\":\"2026-11-24T22:28:45.495604Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"change_type\\\": \\\"ADDED\\\",\\n  \\\"object\\\": \\\"TV\\\",\\n  \\\"location\\\": \\\"on a beige media console against the left wall\\\",\\n  \\\"evidence_views\\\": [\\n    6,\\n    7,\\n    8,\\n    9,\\n    10\\n  ],\\n  \\\"other_changes\\\": [\\n    \\\"A beige door is now visible on the right wall in the AFTER views\\\"\\n  ]\\n}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":39692921125,\"load_duration\":3446250792,\"prompt_eval_count\":10547,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":34132892999,\"eval_count\":89,\"eval_duration\":1755198000}",
+  "raw_response_sha256": "d9d88246ac300fff32be783579bff28b1f678bf52ae63e0fa3600bf81a1cadd2",
+  "done_reason": "stop",
+  "output_truncated": false,
+  "status": "ok",
+  "ended_at_utc": "2026-11-24T22:28:45.502+00:00",
+  "wall_seconds": 39.757072
+}

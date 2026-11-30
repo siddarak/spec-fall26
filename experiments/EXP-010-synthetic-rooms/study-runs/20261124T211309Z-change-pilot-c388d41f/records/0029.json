@@ -1,0 +1,144 @@
+{
+  "item_id": "room-08-10",
+  "kind": "change",
+  "room": 8,
+  "views": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "model": {
+    "tag": "gemma4:e4b-it-q4_K_M",
+    "digest": "dc35e8d9c6061baa6f0fa870975ab6932e2542b579b13ea0f199fa4bb7300c9c"
+  },
+  "prompt": "You are comparing two sets of images of the same room. Images 1 through 10 are BEFORE views. Images 11 through 20 are AFTER views. Within each set, the camera view numbers, in order, are: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. Compare the two sets using visible evidence only. Return one JSON object with exactly these keys: `change_type`, `object`, `location`, `evidence_views`, `other_changes`. `change_type` must be one of `ADDED`, `REMOVED`, `NO_CHANGE`, or `CANNOT_TELL`. If an object was added or removed, describe the specific object and where it is visible, using enough accurate detail to distinguish it from similar objects. For a removal, give its BEFORE location. For an addition, give its AFTER location. Use an empty string for object or location if there is no answerable changed object. `evidence_views` is a list of the camera view numbers that support the answer. `other_changes` is a list of other changes only if clearly visible. If the images are insufficient, choose `CANNOT_TELL` rather than guessing. Do not infer changes from object category alone.",
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "seed": 20261124
+  },
+  "think": false,
+  "truncate_requested": false,
+  "started_at_utc": "2026-11-24T21:46:03.488+00:00",
+  "ordered_images": [
+    {
+      "path": "room-08/before/view-01.png",
+      "sha256": "4c9d0c8b874e579f7c00842b623db07bc0307ae4da2da1cfc47fac948df68867",
+      "size_bytes": 761963
+    },
+    {
+      "path": "room-08/before/view-02.png",
+      "sha256": "54b8cbf3a9080af92683e926fb87fdfc20ebaaff2543d9d22ba0f8c210f744c6",
+      "size_bytes": 802666
+    },
+    {
+      "path": "room-08/before/view-03.png",
+      "sha256": "98ad34b719d3507130e7d6b7f30a4e9d71e8ffa37fd85ab20ad94828a11d4e05",
+      "size_bytes": 767098
+    },
+    {
+      "path": "room-08/before/view-04.png",
+      "sha256": "4f6eb9ed6242d3d3e4256d5b9dc059e2ae06dc872dc11af3c62fa343ffb4bcab",
+      "size_bytes": 811786
+    },
+    {
+      "path": "room-08/before/view-05.png",
+      "sha256": "933141d132c350fa2efe734a429bafe810af35546b6b2a5ebc731cc5b9f3b980",
+      "size_bytes": 777209
+    },
+    {
+      "path": "room-08/before/view-06.png",
+      "sha256": "b49a63a28de33ceabc28810282061627093ef99d34d4a4b91ee47eacabaa17b2",
+      "size_bytes": 796957
+    },
+    {
+      "path": "room-08/before/view-07.png",
+      "sha256": "4212d2ca09a3c18879fb95951e851554192fcd6d1e759586c5a4f98b82a1370d",
+      "size_bytes": 766424
+    },
+    {
+      "path": "room-08/before/view-08.png",
+      "sha256": "f7bb96e2c294bb999ab98d2d1aa7bf2ac48b5cf97f69e7eb9412d3130e03d175",
+      "size_bytes": 816679
+    },
+    {
+      "path": "room-08/before/view-09.png",
+      "sha256": "d420a27f109a2400f6bbdf3b3ac7c59c4c9bd372f89e95fd32b05d1733de70a5",
+      "size_bytes": 797581
+    },
+    {
+      "path": "room-08/before/view-10.png",
+      "sha256": "cfd8d432e79028d3ccb84ab54f912a0fe2bf4a28cf9269d23b3f1573c139d24b",
+      "size_bytes": 786489
+    },
+    {
+      "path": "room-08/after/view-01.png",
+      "sha256": "5d8a8c03a8787b09f8489feaa9dac3184d5ea0da7b1df41978813284aad4888d",
+      "size_bytes": 760857
+    },
+    {
+      "path": "room-08/after/view-02.png",
+      "sha256": "e3e52c2f405ba3a02ade2be3065628196559920eedae15c23660109bb180b4c4",
+      "size_bytes": 800121
+    },
+    {
+      "path": "room-08/after/view-03.png",
+      "sha256": "e3945c7a5f47607e71364c681d7e2bfae690239eda75cb073599c746ae33f5c4",
+      "size_bytes": 766638
+    },
+    {
+      "path": "room-08/after/view-04.png",
+      "sha256": "f0b0ea2bd65185334492cb8eb3d990ea01ca682aeb19dcdf2b5a4a4907727b1a",
+      "size_bytes": 809676
+    },
+    {
+      "path": "room-08/after/view-05.png",
+      "sha256": "8ba4e098a880a05ceea98505179bf14c7391e6f81638ba81e3a3b1ede2c18730",
+      "size_bytes": 776209
+    },
+    {
+      "path": "room-08/after/view-06.png",
+      "sha256": "14a660823551288f38d13c372dbda68591884bdc6e88347e7c9125a659f77139",
+      "size_bytes": 794858
+    },
+    {
+      "path": "room-08/after/view-07.png",
+      "sha256": "3acd560b9ffd8b1b64441cbd7caf3463530c4593ebfb35644a7a2c541b797036",
+      "size_bytes": 766254
+    },
+    {
+      "path": "room-08/after/view-08.png",
+      "sha256": "d5ffa3648ee09f6c58e5e8b40ed814d4eeade3027ddf3c6412e3fa0f8da66b72",
+      "size_bytes": 814812
+    },
+    {
+      "path": "room-08/after/view-09.png",
+      "sha256": "85b16f00c7db15290838e0e8df99585660f3e0ff291fcc866b8ce457fc182ef2",
+      "size_bytes": 796734
+    },
+    {
+      "path": "room-08/after/view-10.png",
+      "sha256": "5ae80cf74fac481c6d2cbaa1c4006e22f7141d09876b80b66ee754efd7d662c0",
+      "size_bytes": 785493
+    }
+  ],
+  "request_sha256": "6c5125cdf34d5bcbac1407679a48677342e58354c411b583169b16088fd8e76e",
+  "http_status": 200,
+  "raw_response_body": "{\"model\":\"gemma4:e4b-it-q4_K_M\",\"created_at\":\"2026-11-24T21:46:23.329438Z\",\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\n  \\\"change_type\\\": \\\"ADDED\\\",\\n  \\\"object\\\": \\\"blue rectangular blocks\\\",\\n  \\\"location\\\": \\\"on the floor near the foot of the bed in the foreground\\\",\\n  \\\"evidence_views\\\": [\\n    \\\"11\\\",\\n    \\\"12\\\",\\n    \\\"13\\\",\\n    \\\"14\\\",\\n    \\\"15\\\",\\n    \\\"16\\\",\\n    \\\"17\\\",\\n    \\\"18\\\",\\n    \\\"19\\\",\\n    \\\"20\\\"\\n  ],\\n  \\\"other_changes\\\": []\\n}\\n```\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":19740453083,\"load_duration\":4335516083,\"prompt_eval_count\":6103,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":13432379000,\"eval_count\":127,\"eval_duration\":1382232000}",
+  "raw_response_sha256": "f72ebad6f399d5eb3965f2eb84b02b90cd78fc4a9b1566484784e156294e1654",
+  "done_reason": "stop",
+  "output_truncated": false,
+  "status": "ok",
+  "ended_at_utc": "2026-11-24T21:46:23.330+00:00",
+  "wall_seconds": 19.841758
+}

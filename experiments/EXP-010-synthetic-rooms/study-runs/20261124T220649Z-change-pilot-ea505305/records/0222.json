@@ -1,0 +1,67 @@
+{
+  "item_id": "room-10-3",
+  "kind": "change",
+  "room": 10,
+  "views": [
+    1,
+    2,
+    3
+  ],
+  "model": {
+    "tag": "qwen3-vl:4b-instruct-q4_K_M",
+    "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+  },
+  "prompt": "You are comparing two sets of images of the same room. Images 1 through 3 are BEFORE views. Images 4 through 6 are AFTER views. Within each set, the camera view numbers, in order, are: 1, 2, 3. Compare the two sets using visible evidence only. Return one JSON object with exactly these keys: `change_type`, `object`, `location`, `evidence_views`, `other_changes`. `change_type` must be one of `ADDED`, `REMOVED`, `NO_CHANGE`, or `CANNOT_TELL`. If an object was added or removed, describe the specific object and where it is visible, using enough accurate detail to distinguish it from similar objects. For a removal, give its BEFORE location. For an addition, give its AFTER location. Use an empty string for object or location if there is no answerable changed object. `evidence_views` is a list of the camera view numbers that support the answer. `other_changes` is a list of other changes only if clearly visible. If the images are insufficient, choose `CANNOT_TELL` rather than guessing. Do not infer changes from object category alone.",
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "seed": 20261124
+  },
+  "think": false,
+  "truncate_requested": false,
+  "started_at_utc": "2026-11-24T23:58:44.862+00:00",
+  "ordered_images": [
+    {
+      "path": "room-10/before/view-01.png",
+      "sha256": "24f2d60823043fe6c23be1f9aab0e977d260a5a32a39313ef72d81c55a075b2b",
+      "size_bytes": 714045
+    },
+    {
+      "path": "room-10/before/view-02.png",
+      "sha256": "e976e2dcdee6a02a28d9e9a23a12add50a146cbb205aac58a1e503d49722835e",
+      "size_bytes": 748996
+    },
+    {
+      "path": "room-10/before/view-03.png",
+      "sha256": "295629cc7cb3e115cb0e8e2e513443364e5f811a1b8091a77b6f51c353655dd8",
+      "size_bytes": 712791
+    },
+    {
+      "path": "room-10/after/view-01.png",
+      "sha256": "48c006e2fe25c5d8e9750f3613210e82931867bfcaafd26655b7fc0d175353a3",
+      "size_bytes": 713505
+    },
+    {
+      "path": "room-10/after/view-02.png",
+      "sha256": "a820733810923094474be00d969a3a7de920635e60155244773d15484849f976",
+      "size_bytes": 748795
+    },
+    {
+      "path": "room-10/after/view-03.png",
+      "sha256": "cfab9c1f7455c28cc4fa71d1bc727b0a93cb65284b101b310f9336f6d7199947",
+      "size_bytes": 712051
+    }
+  ],
+  "request_sha256": "f8d6200cbb260be05f0a9c71fa24b54837e0bbc53e09a30983ce768c1efb0f70",
+  "http_status": 200,
+  "raw_response_body": "{\"model\":\"qwen3-vl:4b-instruct-q4_K_M\",\"created_at\":\"2026-11-24T23:59:07.632169Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"change_type\\\": \\\"REMOVED\\\",\\n  \\\"object\\\": \\\"yellow box\\\",\\n  \\\"location\\\": \\\"on the sofa\\\",\\n  \\\"evidence_views\\\": [\\n    1,\\n    3\\n  ],\\n  \\\"other_changes\\\": [\\n    \\\"The television has been added to the left wall in the AFTER views (views 2 and 5).\\\"\\n  ]\\n}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":22731323250,\"load_duration\":2386371541,\"prompt_eval_count\":6406,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":18790114000,\"eval_count\":78,\"eval_duration\":1363435000}",
+  "raw_response_sha256": "161ee22debe9465395741cf30c6edd92440894382ff3423fcc17ae59c82172f1",
+  "done_reason": "stop",
+  "output_truncated": false,
+  "status": "ok",
+  "ended_at_utc": "2026-11-24T23:59:07.648+00:00",
+  "wall_seconds": 22.78668
+}

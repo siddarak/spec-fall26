@@ -1,0 +1,89 @@
+{
+  "item_id": "room-03-5",
+  "kind": "change",
+  "room": 3,
+  "views": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "model": {
+    "tag": "qwen3-vl:4b-instruct-q4_K_M",
+    "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+  },
+  "prompt": "You are comparing two sets of images of the same room. Images 1 through 5 are BEFORE views. Images 6 through 10 are AFTER views. Within each set, the camera view numbers, in order, are: 1, 2, 3, 4, 5. Compare the two sets using visible evidence only. Return one JSON object with exactly these keys: `change_type`, `object`, `location`, `evidence_views`, `other_changes`. `change_type` must be one of `ADDED`, `REMOVED`, `NO_CHANGE`, or `CANNOT_TELL`. If an object was added or removed, describe the specific object and where it is visible, using enough accurate detail to distinguish it from similar objects. For a removal, give its BEFORE location. For an addition, give its AFTER location. Use an empty string for object or location if there is no answerable changed object. `evidence_views` is a list of the camera view numbers that support the answer. `other_changes` is a list of other changes only if clearly visible. If the images are insufficient, choose `CANNOT_TELL` rather than guessing. Do not infer changes from object category alone.",
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 256,
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": 0,
+    "seed": 20261124
+  },
+  "think": false,
+  "truncate_requested": false,
+  "started_at_utc": "2026-11-24T22:32:13.626+00:00",
+  "ordered_images": [
+    {
+      "path": "room-03/before/view-01.png",
+      "sha256": "afea3d24ab9e548264f4820db5fabab03d5bc3764f9053cf13b0a1039b3536cc",
+      "size_bytes": 789235
+    },
+    {
+      "path": "room-03/before/view-02.png",
+      "sha256": "4c2e35be71cd4020c94e7ae20f6a0dc179d62d5ee3ab732dfc6369cdbd442e72",
+      "size_bytes": 758456
+    },
+    {
+      "path": "room-03/before/view-03.png",
+      "sha256": "afaf0239a234d7876c6f2e25eedb99a490b3e70d8750f3946b177d2cbf7b0698",
+      "size_bytes": 789135
+    },
+    {
+      "path": "room-03/before/view-04.png",
+      "sha256": "fbc42590790c15672687ea29d282aa5ebd820cdf16a66cc331245460c4ea8955",
+      "size_bytes": 785201
+    },
+    {
+      "path": "room-03/before/view-05.png",
+      "sha256": "4075c2a415fa90f7f92e68a93b3317bd1dc85aa733607892647a3b03b2e9f266",
+      "size_bytes": 757182
+    },
+    {
+      "path": "room-03/after/view-01.png",
+      "sha256": "987b003ec82ca4bd0ff305332f19eba71fbdf878501bed9d72dee3dc5d69b6a5",
+      "size_bytes": 789235
+    },
+    {
+      "path": "room-03/after/view-02.png",
+      "sha256": "8e15173f2815541084ca52a8bb2771336486ab19b098dd01c90ce0ccfa885b42",
+      "size_bytes": 761933
+    },
+    {
+      "path": "room-03/after/view-03.png",
+      "sha256": "ec9ddaea8e3b978ce6adb711eecaee68659b5710d6dceace8bd1ebc87a1800f6",
+      "size_bytes": 789031
+    },
+    {
+      "path": "room-03/after/view-04.png",
+      "sha256": "478ff1bc7b76a6c8862eb535861987e58bcb4bb4b1ba22dad809fdb9e80f58b4",
+      "size_bytes": 785201
+    },
+    {
+      "path": "room-03/after/view-05.png",
+      "sha256": "838a80f05f9df9a73ef30f30c0eeb8e2c56ba59cd6d6dad87484fb713f3f0cde",
+      "size_bytes": 761370
+    }
+  ],
+  "request_sha256": "57c274b620b03cb7c8de7638e9567476419dc7f622d6fabc524cea063349f294",
+  "http_status": 200,
+  "raw_response_body": "{\"model\":\"qwen3-vl:4b-instruct-q4_K_M\",\"created_at\":\"2026-11-24T22:32:51.774493Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"change_type\\\": \\\"ADDED\\\",\\n  \\\"object\\\": \\\"small pink cube\\\",\\n  \\\"location\\\": \\\"floor, right of bed, near the right wall\\\",\\n  \\\"evidence_views\\\": [7, 10],\\n  \\\"other_changes\\\": []\\n}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":38089597042,\"load_duration\":2681378042,\"prompt_eval_count\":10517,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":33967114000,\"eval_count\":56,\"eval_duration\":1089940000}",
+  "raw_response_sha256": "3a640e08d044f3e06cd99c3bf2662f97e5c1a05b6200d3648fcf758fc72e36d2",
+  "done_reason": "stop",
+  "output_truncated": false,
+  "status": "ok",
+  "ended_at_utc": "2026-11-24T22:32:51.777+00:00",
+  "wall_seconds": 38.151407
+}
