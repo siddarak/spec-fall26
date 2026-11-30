@@ -1,40 +1,40 @@
-# Is the mug really gone?
+# Detecting changes in a room
 
 Darak Siddhesh · Cornell University
 
 Recording target: 1 minute 53 seconds. The cues are for delivery; the bullets are the spoken script.
 
-## 0:00 to 0:20 · Is the mug really gone?
+## 0:00 to 0:19 · Detecting changes in a room
 
-*Start as if you’re describing a photo to a friend. Let the second sentence breathe.*
+*Start with the coffee table. Introduce the reason for showing several angles.*
 
-- Imagine taking a photo of your coffee table. Later, from the doorway, you take another. This time you can’t see your mug.
-- Did someone move it, or is it just out of view? I gave that question to four AI models.
+- A mug can disappear from a photo just because the camera moved.
+- I tested four AI models on rooms I could edit myself, so I knew when something really had changed.
 
-## 0:20 to 0:44 · One edit per room
+## 0:19 to 0:41 · I changed one object in each room
 
-*Follow the cream mug across the two pictures. The pink mug is a useful landmark.*
+*Follow the cream mug across the two photos.*
 
-- Here I know the answer. I removed the cream mug. The pink one stayed.
-- I made one edit in each of ten Blender rooms. The models saw matching photos from one to ten angles and told me what changed and where.
+- I took the cream mug off this table. The blue and pink mugs stayed.
+- Across ten rooms, I added one object in five and removed one in five. I showed the models matching views before and after and asked them to name the change, the object and its location.
 
-## 0:44 to 1:08 · The four models at five angles
+## 0:41 to 1:05 · All four models labeled every addition correctly
 
-*Move from the additions column to the removals. Leave the individual numbers on screen.*
+*Use the blue cube as the easy case, then contrast it with the mug.*
 
-- With five angles, all four models correctly labeled every addition. They all found this blue cube. For removals, the best score was two out of five.
-- Back at the coffee table, two models said something was removed. One named a television. The other named a plant.
+- At five camera angles, every model labeled every addition correctly. All four even located this blue cube. For removals, the best score was two out of five.
+- Two models correctly said something was removed in the mug scene. One named a television and the other a plant.
 
-## 1:08 to 1:31 · When the room stayed the same
+## 1:05 to 1:29 · I showed the same five photos twice
 
-*Slow down on “the very same five pictures.” The repeated desk photos are intentional.*
+*Indicate the matching rows, then give the result across all ten rooms.*
 
-- So I tried something simpler. I showed each model five pictures, then the very same five again.
-- Across ten rooms, nineteen of forty replies still reported a change. Two models even agreed that a window appeared in this room.
+- I also gave each model the same five photos twice. Nothing changed.
+- Yet in nineteen of forty answers, the models said something was added or removed. Two reported a new window in this room. Their answers don’t tell me why.
 
-## 1:31 to 1:53 · Would putting the mug back be easier?
+## 1:29 to 1:53 · Next, I’d test the same mug both ways
 
-*Return to the table. The mug disappears and comes back during the slide show. Say what this reversal would let you learn.*
+*The top row was tested. The bottom row illustrates the proposed follow-up.*
 
-- There’s a catch. Boxes only ever appeared as additions in my rooms.
-- Next I’d run the mug scene both ways, taking it away and putting it back. That would tell me whether the direction matters when the object stays the same.
+- The objects themselves could explain part of the gap. Boxes were only ever added.
+- Next I’d reverse the mug photos, so the cream mug appears. Then I could compare adding and removing the very same mug, seen from the same angles.
